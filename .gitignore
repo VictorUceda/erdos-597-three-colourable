@@ -1,0 +1,5 @@
+.DS_Store
+*.olean
+*.log
+!review/referee_J/*.log
+__pycache__/

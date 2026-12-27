@@ -1,0 +1,48 @@
+# The 40 graphs with at most 13 vertices that have no Hasse orientation without triple diamond
+# while each of their proper subgraphs has one (PROOF.md, Theorem 11.1(iv)).  A graph H with at most
+# 13 vertices contains none of them if and only if omega_1*omega -> (omega_1*omega, H)^2 is a
+# theorem of ZFC (if ZFC is consistent).
+# Columns: graph6 code, vertices, edges, chromatic number, type:
+#   noncover = not a cover graph (no Hasse orientation)
+#   cover    = cover graph, but every Hasse orientation has a triple diamond
+# Check:  grep -v '^#' data/minimal_obstructions.txt | python3 scripts/orientations.py minimal
+Bw  3  3 3 noncover  the triangle
+J?BD@g]Qvo? 11 20 4 noncover  the Groetzsch graph
+J?bFF`wN?{? 11 22 3 cover     the Andrasfai graph And(4) = C11(1,4)
+K?`DAboU_^Si 12 24 3 cover
+K?AAF@S]?}TS 12 22 4 noncover
+K?BD@hWFf_HW 12 22 4 noncover
+L??CA?{{BS@ydQ 13 24 4 noncover
+L??CE?o{@e@}rI 13 25 3 cover
+L??CBBOI_^Qi^? 13 24 4 noncover
+L??ED@OEO]Cu~? 13 24 4 noncover
+L??EDBW{AqBgBs 13 25 3 cover
+L??ED?qRARBw|? 13 24 4 noncover
+L??ED?qrDoGkFo 13 24 4 noncover
+L??E@_qBp{]ArW 13 27 3 cover
+L??E@_imF_YcP[ 13 25 3 cover
+L?AAD@o{AiVOai 13 25 3 cover
+L?AAD@oT@w@{ic 13 24 4 noncover
+L?AAD@W{AY?}gi 13 25 3 cover
+L?AADb_m?tFOBw 13 25 3 cover
+L?AADag[Ah^?ae 13 25 3 cover
+L?AA@qoYAX^?ce 13 25 3 cover
+L?AEB?oDFoBwa[ 13 24 4 noncover
+L?AEBBo]@wBoBw 13 26 3 cover
+L?AEBBo\@wBoBw 13 26 3 cover
+L?AEB?W{BwFoBs 13 26 3 cover
+L?AEB?wLFOPIFo 13 24 4 noncover
+L?AEB?wFf_N_Bq 13 26 3 cover
+L?AEBAwDrgFoyC 13 27 3 cover
+L?AEB?c{@[N_Bs 13 25 3 cover
+L?AEB?cuBgPKFo 13 24 4 noncover
+L?AEB?s]?mFoyA 13 26 3 cover
+L?AEF@oM?{N_Bw 13 26 3 cover
+L?AEF@oFBoFoBw 13 26 3 cover
+L?AEFBo]@wBoBo 13 26 3 cover
+L?AEF?wDvOBo^? 13 26 3 cover
+L?AEF@cHfoB[N_ 13 27 3 cover
+L?AE@aoqQY^?Bw 13 26 3 cover
+L?AE@bGY?ln_N_ 13 26 3 cover
+L?AE@bGy?lN_N_ 13 26 3 cover
+L?ABAaGyAh?}aq 13 25 3 cover

@@ -1,0 +1,9 @@
+# The two triangle-free graphs with 12 vertices that have no schedule but have a schedule with
+# sinks (PROOF.md, Fact 9.9): the circulant graph C12(2,3) and a graph with 23 edges.
+# Format as in schedules_n*.txt: graph6 code, then the sequence as a word in which every vertex
+# (a digit in base 36) occurs twice, first for its creation, then for its pick.  The second line is
+# the sequence for H2 printed in PROOF.md; the first is a sequence for C12(2,3) in the labelling
+# of its graph6 code (PROOF.md prints one in the labelling of Z/12; `sinks.py examples` checks both).
+# Check:  python3 scripts/sinks.py check < data/sink_schedules_12.txt
+K?`FE`wl?{Dg 0123645aa688997bb2457013
+K?`@F@wlEcBw 01234568899aa7bb34567012

@@ -1,0 +1,19 @@
+# The 11 two-connected triangle-free graphs with 14 vertices that have a Hasse orientation
+# without triple diamond and for which no schedule with sinks and couplings was found (PROOF.md,
+# Fact 9.16(c), Fact 10.7 and Theorem 11.2): for these graphs we do not know whether
+# omega_1*omega -> (omega_1*omega, H)^2 is a theorem of ZFC.
+# Columns: graph6 code, number of edges, number of Hasse orientations without triple diamond
+# (each of which has an admissible linear extension; `scripts/admissible.c -a`), and an
+# admissible order (PROOF.md, Section 10): the vertices, as digits in base 36, smallest first.
+# Check:  python3 scripts/admissible.py check < data/open_14.txt
+M??CB@oq?NeqfO^_? 30 2 78abc0d3514926
+M??E@_ik?]GmtG~?? 30 2 79a6bcd0152483
+M??E@b_k@sJ_pQB{? 29 8 012b3cd546a789
+M??ED@OEo^V_^?hK? 30 4 029a4678135bcd
+M??ED@OUO^N_n?hK? 30 4 89a7b16c3d0245
+M?AA@aHw?]~?\GDk? 30 2 1235687b49a0dc
+M?AAD@OyAyFoigDs? 30 6 35789a1bc240d6
+M?AAD@Wgn_FoVOBq? 30 6 457a012938bcd6
+M?AADBO\@\VOVOA{? 31 18 4689ab2c1305d7
+M?AAD_kyF_HgN_ch? 30 2 08bc256137ad49
+M?AEB?o\?m^?BwaM? 30 4 09ac4567b1823d

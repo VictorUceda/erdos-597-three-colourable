@@ -1,0 +1,8 @@
+cross EUR? 012345234501 at the creation of 5: (S2+) fails (couplings (0, 2, 3) and (1, 3, 4) start together) and (S3+) fails (5 is not picked immediately)
+partners EQr? 012345234501 at the creation of 5: (S2+) fails (couplings (0, 2, 4) and (1, 3, 4) start together) and (S3+) fails (5 is not picked immediately)
+old binding FU`A? 01234562345601 at the creation of 5: (S2+) fails (3 is bound) and (S3+) fails (5 is not picked immediately)
+two arms EsG_ 012345145230 at the creation of 5: (S2+) fails (the bound vertex 2 has the open upper neighbour 4) and (S3+) fails (5 is not picked immediately)
+early pick EsHW 012345541230 (C) fails: 4 is picked while its neighbour 2 is bound
+bound singleton EU`? 012345234501 at the creation of 5: (S2+) fails (3 is bound) and (S3+) fails (5 is not picked immediately)
+successive partners FQqA? 01234562345601 at the creation of 6: (S2+) fails (4 is bound) and (S3+) fails (6 is not picked immediately)
+bound sink witness EU`? 012345523401 at the creation of 5: (S2+) fails (3 is not picked before 5) and (S3+) fails (3 is bound)

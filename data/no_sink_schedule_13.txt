@@ -1,0 +1,1823 @@
+# The 1 815 triangle-free graphs with 13 vertices that have no schedule with sinks (PROOF.md,
+# Fact 9.10), in the order of `geng -t 13`.  None of them has a Hasse orientation without triple
+# diamond, so for each of them omega_1*omega -> (omega_1*omega, H)^2 fails under CH:
+#   noncover = not a cover graph (no Hasse orientation)   (1 105 graphs)
+#   cover    = cover graph, but every Hasse orientation has a triple diamond   (710 graphs)
+# "2-connected" marks the 1 552 graphs that are 2-connected; "minimal" marks the 34 graphs all of
+# whose proper subgraphs have a Hasse orientation without triple diamond.
+# Check:  grep -v '^#' data/no_sink_schedule_13.txt | cut -d' ' -f1 | python3 scripts/orientations.py classify
+L???EA_KVoB{Rk noncover 24 edges 2-connected
+L???EA_KOr^?Rk noncover 22 edges
+L???EA_KOrHE}? noncover 20 edges
+L???EA_KOrHE~? noncover 21 edges
+L???EA_KOrHE~_ noncover 22 edges
+L???EA_KOrHe}? noncover 21 edges
+L???EA_KOrHe~? noncover 22 edges
+L???EA_KOrHe}_ noncover 22 edges
+L???EA_KOrHe~_ noncover 23 edges
+L???EA_KOrHu~? noncover 23 edges
+L???EA_KOrHu~_ noncover 24 edges 2-connected
+L???EA_KOz^?Rk noncover 23 edges
+L???EA_KOz^ORk noncover 24 edges 2-connected
+L???EA_KOzHe}? noncover 22 edges
+L???EA_KOzHe~? noncover 23 edges
+L???EA_KOzHe}_ noncover 23 edges
+L???EA_KOzHe~_ noncover 24 edges
+L???EA_KOzHU}? noncover 22 edges
+L???EA_KOzHU~? noncover 23 edges
+L???EA_KOzHU~_ noncover 24 edges 2-connected
+L???EA_KOzHu~? noncover 24 edges
+L???EA_KOzHu~_ noncover 25 edges 2-connected
+L???EA_KO~Hu~? noncover 25 edges 2-connected
+L???EA_KO~Hu~_ noncover 26 edges 2-connected
+L???EA_MOn]_Pk noncover 23 edges
+L???EA_MQL}_Fw noncover 24 edges 2-connected
+L???EA_MQLbk~? noncover 24 edges
+L???EA_MQLbk|_ noncover 24 edges 2-connected
+L???EA_MQLbk~_ noncover 25 edges 2-connected
+L???EA_MQLb{~? noncover 25 edges 2-connected
+L???EA_MQLb{~_ noncover 26 edges 2-connected
+L???EA_EXi^?Qi noncover 22 edges
+L???EA_EXiHT~? noncover 23 edges
+L???EA_EXiHT~_ noncover 24 edges 2-connected
+L???EAoMO^\_Pk noncover 24 edges 2-connected
+L???EAoRG^EY}_ noncover 25 edges 2-connected
+L???EAoRG^EY~_ noncover 26 edges 2-connected
+L???E?pi?mgu~? noncover 24 edges 2-connected
+L???E?pi?mgu|_ noncover 24 edges
+L???E?pi?mgu~_ noncover 25 edges 2-connected
+L???E?pJSX^?Se noncover 23 edges
+L??CAB_uAkB[iQ noncover 23 edges
+L??CAB_uAkTHFw noncover 24 edges 2-connected
+L??CAB_mBcB[bQ noncover 23 edges
+L??CAB_mBcPhFw noncover 24 edges 2-connected
+L??CAB_SeoB[iS noncover 22 edges
+L??CAB_SeoB[jS noncover 23 edges
+L??CAB_SeoB{jS noncover 24 edges 2-connected
+L??CAB_SeoTIFw noncover 23 edges
+L??CAB_SeoPiEw noncover 22 edges
+L??CAB_SeoPiFw noncover 23 edges
+L??CAB_SboB[iS noncover 22 edges
+L??CAB_SboB[jS noncover 23 edges
+L??CAB_SboB{jS noncover 24 edges 2-connected
+L??CAB_SfoB[iS noncover 23 edges
+L??CAB_SfoB[jS noncover 24 edges
+L??CAB_SfoTIFw noncover 24 edges
+L??CAB_SfoTiFw noncover 25 edges 2-connected
+L??CAB_SewB[jS noncover 24 edges 2-connected
+L??CAB_SewTIEw noncover 23 edges
+L??CAB_SewTIFw noncover 24 edges 2-connected
+L??CAB_SewPiEw noncover 23 edges
+L??CAB_SewPiFw noncover 24 edges
+L??CAB_SewTiFw noncover 25 edges 2-connected
+L??CAB_SbwB[iS noncover 23 edges
+L??CAB_SbwB[jS noncover 24 edges 2-connected
+L??CAB_SbwB{jS noncover 25 edges 2-connected
+L??CAB_SfwB{jS noncover 26 edges 2-connected
+L??CAB_S_VNOjS noncover 23 edges
+L??CAB_S_VLoiS noncover 22 edges
+L??CAB_S_VLojS noncover 23 edges
+L??CAB_S_VTI]_ noncover 22 edges
+L??CAB_S_VTI^_ noncover 23 edges
+L??CAB_S_VTi^_ noncover 24 edges 2-connected
+L??CAB_S_vNojS noncover 25 edges 2-connected
+L??CAB_S_vTI~? noncover 24 edges
+L??CAB_S_vTi~? noncover 25 edges 2-connected
+L??CAB_S_^NOiS noncover 23 edges
+L??CAB_S_^NOjS noncover 24 edges 2-connected
+L??CAB_S_^NojS noncover 25 edges 2-connected
+L??CAB_S_^TI^_ noncover 24 edges 2-connected
+L??CAB_UfgA{hS noncover 24 edges
+L??CAB_UewA{hS noncover 24 edges 2-connected
+L??CAB_UbKA{hS noncover 23 edges
+L??CAB_UbKSiFw noncover 24 edges 2-connected
+L??CAB_UbkA{hS noncover 24 edges
+L??CAB_Ubk@{hS noncover 24 edges 2-connected
+L??CAB_U_nN_hS noncover 24 edges 2-connected
+L??CAB_UdI}_Fw noncover 25 edges 2-connected
+L??CAB_UdIz_Fw noncover 25 edges 2-connected
+L??CAB_UdIn_Fw noncover 25 edges 2-connected
+L??CAB_UdI~_Fw noncover 26 edges 2-connected
+L??CAB_UdImoFw noncover 25 edges 2-connected
+L??CAB_UdIa{~? noncover 25 edges 2-connected
+L??CAB_UdIa{^_ noncover 25 edges 2-connected
+L??CAB_UdIb{^_ noncover 26 edges 2-connected
+L??CAB_Cy[MOkQ noncover 22 edges
+L??CAB_Cy[NOkQ noncover 23 edges
+L??CAB_Cy[UH^_ noncover 24 edges 2-connected
+L??CABorBSQhBw noncover 24 edges 2-connected
+L??CABoY_^N_dS noncover 25 edges 2-connected
+L??CABoY_^ModS noncover 25 edges 2-connected
+L??CABoY_^Qi~? noncover 26 edges 2-connected
+L??CAAwxCiBYYa noncover 24 edges 2-connected
+L??CA?{{BS@ydQ noncover 24 edges 2-connected minimal
+L??CE@_uChB[Ya noncover 23 edges
+L??CE@_uChLPFw noncover 24 edges 2-connected
+L??CE@_KfoB[bK noncover 23 edges
+L??CE@_KfoPeFw noncover 24 edges 2-connected
+L??CE@_KcX~_Fw noncover 25 edges 2-connected
+L??CE@_eNgA{Xc noncover 24 edges
+L??CE@_eMwA{Xc noncover 24 edges 2-connected
+L??CE@_eJK}_Fw noncover 25 edges 2-connected
+L??CE@_eJKz_Fw noncover 25 edges 2-connected
+L??CE@_eJK~_Fw noncover 26 edges 2-connected
+L??CE@_eJKa{~? noncover 25 edges 2-connected
+L??CEB_{BcEWCw cover    22 edges
+L??CEB_{BcEWEw cover    23 edges
+L??CEB_{BcEWFw cover    24 edges
+L??CEB_{BcFWEw cover    24 edges
+L??CEB_{BcFWDw cover    24 edges
+L??CEB_{BcFWFw cover    25 edges
+L??CEB_{BcFwFw cover    26 edges 2-connected
+L??CEB_{BsFWFw cover    26 edges
+L??CEB_{BsEwFw cover    26 edges 2-connected
+L??CEB_{BsFwFw cover    27 edges 2-connected
+L??CEB_{BsB[Mo cover    25 edges
+L??CEB_{BsB[Lo cover    25 edges
+L??CEB_{BsB[No cover    26 edges
+L??CEB_{BsA{Mo cover    25 edges
+L??CEB_{BsA{No cover    26 edges 2-connected
+L??CEB_{B{B{No cover    28 edges 2-connected
+L??CEB_{@eNOEw cover    24 edges
+L??CEB_{@eNODw cover    24 edges
+L??CEB_{@eNOFw cover    25 edges
+L??CEB_{@eNoFw cover    26 edges 2-connected
+L??CEB_{@uNoFw cover    27 edges 2-connected
+L??CEB_}BsFwFw cover    28 edges 2-connected
+L??CEB_}BkFWFw cover    27 edges 2-connected
+L??CEB_}BkFwFw cover    28 edges 2-connected
+L??CEB_}B{B{No cover    29 edges 2-connected
+L??CEB_}@uNOFw cover    27 edges
+L??CEB_}@uNoFw cover    28 edges 2-connected
+L??CEB_}@mNOFw cover    27 edges 2-connected
+L??CEB_}@mMoFw cover    27 edges 2-connected
+L??CEB_}@mNoFw cover    28 edges 2-connected
+L??CEB_}?vNOMo cover    26 edges
+L??CEB_}?vNONo cover    27 edges
+L??CEB_}?vMoMo cover    26 edges
+L??CEB_}?vMoLo cover    26 edges 2-connected
+L??CEB_}?vMoNo cover    27 edges 2-connected
+L??CEB_}?vNoNo cover    28 edges 2-connected
+L??CEB_}?nNOMo cover    26 edges
+L??CEB_}?nNOLo cover    26 edges 2-connected
+L??CEB_}?nNONo cover    27 edges 2-connected
+L??CEB_}?nMoMo cover    26 edges 2-connected
+L??CEB_}?nMoNo cover    27 edges 2-connected
+L??CEB_}?nNoNo cover    28 edges 2-connected
+L??CEB_~?~NoNo cover    30 edges 2-connected
+L??CEB_[foFWFw cover    26 edges
+L??CEB_[foEwFw cover    26 edges 2-connected
+L??CEB_[foFwFw cover    27 edges 2-connected
+L??CEB_[foB[Mo cover    25 edges
+L??CEB_[foB[Lo cover    25 edges
+L??CEB_[foB[No cover    26 edges
+L??CEB_[foA{Mo cover    25 edges
+L??CEB_[foA{Lo cover    25 edges
+L??CEB_[foA{No cover    26 edges 2-connected
+L??CEB_[fwB{No cover    28 edges 2-connected
+L??CEB_[`e^?Ew cover    24 edges
+L??CEB_[`e^?Dw cover    24 edges
+L??CEB_[`e^?Fw cover    25 edges
+L??CEB_[`e^_Fw cover    26 edges 2-connected
+L??CEB_[`uB{~? cover    27 edges 2-connected
+L??CEB_[_vFW~? cover    26 edges
+L??CEB_[_vEw~? cover    26 edges 2-connected
+L??CEB_[_vFw~? cover    27 edges 2-connected
+L??CEB_]fwB{No cover    29 edges 2-connected
+L??CEB_]`u^_Fw cover    28 edges 2-connected
+L??CEB_]`m^_Fw cover    28 edges 2-connected
+L??CE?o{@e@}rI cover    25 edges 2-connected minimal
+L??CEBoyBcEWDs cover    24 edges
+L??CEBoyBcFWDs cover    25 edges
+L??CEBoyBcEwDs cover    25 edges
+L??CEBoyBcAyNo cover    26 edges 2-connected
+L??CEBoyBsFWBw cover    26 edges
+L??CEBoyBkFWDs cover    26 edges 2-connected
+L??CEBoyBkEwDs cover    26 edges
+L??CEBoy@eMoDs cover    25 edges
+L??CEBoy@eAy^_ cover    26 edges 2-connected
+L??CEBoy@mNODs cover    26 edges 2-connected
+L??CEBoy?^NONo cover    27 edges 2-connected
+L??CEBoy?^LoNo cover    27 edges 2-connected
+L??CEBoy?^NoNo cover    28 edges 2-connected
+L??CEBoy?^FW^_ cover    27 edges 2-connected
+L??CEBoy?^Dw^_ cover    27 edges 2-connected
+L??CEBo}B[DwBw cover    27 edges 2-connected
+L??CEBozB[FWBw cover    27 edges 2-connected
+L??CEBozB[DwBw cover    27 edges
+L??CEBoz@]NOBw cover    27 edges 2-connected
+L??CEBoYfoFWBw cover    26 edges
+L??CEBoYfWFWBw cover    26 edges 2-connected
+L??CEBoY`]^?Bw cover    26 edges 2-connected
+L??CEBoY_^^?No cover    27 edges 2-connected
+L??CEBoY_^\_No cover    27 edges 2-connected
+L??CEBoY_^^_No cover    28 edges 2-connected
+L??CEBoB~oNONo cover    28 edges 2-connected
+L??CEBoB~oLoNo cover    28 edges 2-connected
+L??CEBoB~oNoNo cover    29 edges 2-connected
+L??CEBoB~oDw^_ cover    28 edges 2-connected
+L??CEBoB~WNONo cover    28 edges 2-connected
+L??CEBoB~WLoNo cover    28 edges 2-connected
+L??CEBoB~WNoNo cover    29 edges 2-connected
+L??CEBoB~WFW^_ cover    28 edges 2-connected
+L??CEBoB~WDw^_ cover    28 edges 2-connected
+L??CEBoB~wFw^_ cover    30 edges 2-connected
+L??CEBoBzs^_No cover    29 edges 2-connected
+L??CEAwx@qCwPi noncover 24 edges 2-connected
+L??CEAwx@qEwPi noncover 25 edges 2-connected
+L??CEAwMVgEwPk noncover 26 edges 2-connected
+L??CEAwMVgDwPk noncover 26 edges 2-connected
+L??CE@a{CxBkNo noncover 26 edges 2-connected
+L??CE@afGz^?No noncover 27 edges 2-connected
+L??CE@afGz^_No noncover 28 edges 2-connected
+L??CBB_[foB[bS noncover 25 edges
+L??CBB_[ewB[bS noncover 25 edges 2-connected
+L??CBB_[cY~?Fw noncover 26 edges 2-connected
+L??CBB_[cYz_Fw noncover 26 edges 2-connected
+L??CBB_[cYb[~? noncover 26 edges 2-connected
+L??CBB_[cYb{~? noncover 27 edges 2-connected
+L??CBB_eUgA{Xc noncover 24 edges
+L??CBB_eUgKqFw noncover 25 edges 2-connected
+L??CB@OcSZ^?Ik noncover 23 edges
+L??CB@OcSZ^?Jk noncover 24 edges 2-connected
+L??CB@OcSZDe}? noncover 23 edges
+L??CB@OcSZDe~? noncover 24 edges
+L??CB@OcSZDU~? noncover 24 edges 2-connected
+L??CB@OcSZDu~? noncover 25 edges 2-connected
+L??CB@OERwPkhK noncover 23 edges
+L??CB@OERwPkHk noncover 23 edges 2-connected
+L??CB@OESRSE}? noncover 21 edges
+L??CB@OESRSE~? noncover 22 edges
+L??CB@OESRSe}? noncover 22 edges
+L??CB@OESRSe~? noncover 23 edges
+L??CB@OEOZCe^? noncover 21 edges
+L??CB@OEOZCe~? noncover 22 edges
+L??CB@OEOZSe^? noncover 22 edges
+L??CB@OEOZSe~? noncover 23 edges
+L??CB@OEOZSe^_ noncover 23 edges 2-connected
+L??CB@OESZSe}? noncover 23 edges
+L??CB@OESZSe~? noncover 24 edges
+L??CB@OESZSe^_ noncover 24 edges 2-connected
+L??CB@OESZCu~? noncover 24 edges 2-connected
+L??CB@OeO^N_Hk noncover 24 edges 2-connected
+L??CB@OeO^NOHk noncover 24 edges 2-connected
+L??CB@OePLpk~? noncover 25 edges 2-connected
+L??CB@OePLpk^_ noncover 25 edges 2-connected
+L??CB@Oa[i^?Ii noncover 23 edges
+L??CB@Oa[iDT~? noncover 24 edges 2-connected
+L??CB@OB[qN_Hi noncover 23 edges 2-connected
+L??CB@OB[qCt~? noncover 24 edges 2-connected
+L??CBBOrCq@{Xa noncover 24 edges 2-connected
+L??CBBOVBS@{dQ noncover 24 edges 2-connected
+L??CBBOWbs@{fS noncover 25 edges 2-connected
+L??CBBOWa{@{fS noncover 25 edges 2-connected
+L??CBBOWa{RIBw noncover 24 edges 2-connected
+L??CBBOW_VNOeS noncover 23 edges
+L??CBBOW_VNOfS noncover 24 edges
+L??CBBOW_VJoeS noncover 23 edges
+L??CBBOW_VJofS noncover 24 edges 2-connected
+L??CBBOW_VNofS noncover 25 edges 2-connected
+L??CBBOW_VRI^_ noncover 24 edges
+L??CBBOW_^NofS noncover 26 edges 2-connected
+L??CBBOWcqnOBw noncover 24 edges
+L??CBBOWcq`{^_ noncover 25 edges 2-connected
+L??CBBOQaw@{dS noncover 23 edges
+L??CBBOQ_^Qiz? noncover 24 edges 2-connected
+L??CBBOQ_^Qiv? noncover 24 edges
+L??CBBOQ_^Qi^? noncover 24 edges 2-connected
+L??CBBOQ_^Qi~? noncover 25 edges 2-connected
+L??CBBOI_^Qiz? noncover 24 edges 2-connected
+L??CBBOI_^Qi^? noncover 24 edges 2-connected minimal
+L??CBBOI_^Qi~? noncover 25 edges 2-connected
+L??CBBOUbK@[eQ noncover 23 edges
+L??CBBOUbK@{eQ noncover 24 edges 2-connected
+L??CBBOeUw@{Xc noncover 25 edges 2-connected
+L??CBBOeO^\_Xc noncover 25 edges 2-connected
+L??CBBOeO^\_Hk noncover 25 edges 2-connected
+L??CBBOeO^N_Xc noncover 25 edges 2-connected
+L??CBBOeO^N_Hk noncover 25 edges 2-connected
+L??CBBOeO^NOXc noncover 25 edges 2-connected
+L??CBBOeO^JoXc noncover 25 edges 2-connected
+L??CBBOeRK`{~? noncover 26 edges 2-connected
+L??CBBOeRK`{^_ noncover 26 edges 2-connected
+L??CBBOePL`{~? noncover 26 edges 2-connected
+L??CB@W`[q]_Hi noncover 24 edges 2-connected
+L??CB@[{BS@ydQ noncover 25 edges 2-connected
+L??CBAPwFoLSEs noncover 24 edges
+L??CBAPwFoLSFs noncover 25 edges
+L??CBAPwFoBYZg noncover 25 edges
+L??CBAPwFoByZg noncover 26 edges 2-connected
+L??CBAPwEwLSEs noncover 24 edges
+L??CBAPwEwLSFs noncover 25 edges 2-connected
+L??CBAPwEwHsEs noncover 24 edges 2-connected
+L??CBAPwEwHsFs noncover 25 edges 2-connected
+L??CBAPwEwLsFs noncover 26 edges 2-connected
+L??CBAPwEwBYZg noncover 25 edges 2-connected
+L??CBAPwFwLsFs noncover 27 edges 2-connected
+L??CBAPw?u~_Zg noncover 26 edges 2-connected
+L??CBAPqEgAyXg noncover 23 edges
+L??CBAPqEgAyRg noncover 23 edges
+L??CBAPqEgAyZg noncover 24 edges 2-connected
+L??CBAPqFgHsDs noncover 24 edges 2-connected
+L??CBAPqFgAyJg noncover 24 edges 2-connected
+L??CBAPqFgAyZg noncover 25 edges 2-connected
+L??CBAPqCwAyRg noncover 23 edges
+L??CBAPqCwAyZg noncover 24 edges 2-connected
+L??CBAPqEwKsDs noncover 24 edges 2-connected
+L??CBAPqEwHsDs noncover 24 edges
+L??CBAPqEwAyZg noncover 25 edges 2-connected
+L??CBAPqCyAyZg noncover 25 edges 2-connected
+L??CBAPq?mv_Zg noncover 25 edges 2-connected
+L??CBAPq?m~_Zg noncover 26 edges 2-connected
+L??CBAPyFgHsDs noncover 25 edges 2-connected
+L??CBAPyCyHsDs noncover 25 edges 2-connected
+L??CBAPyBL]_Ds noncover 25 edges
+L??CBAPyBLZ_Ds noncover 25 edges 2-connected
+L??CBAPyA\Z_Ds noncover 25 edges 2-connected
+L??CBAPyA\V_Ds noncover 25 edges 2-connected
+L??CBAPy?m}_Zg noncover 26 edges 2-connected
+L??CBAPy?mz_Zg noncover 26 edges 2-connected
+L??CBAPy?m~_Zg noncover 27 edges 2-connected
+L??CBAPy?mrgZg noncover 26 edges 2-connected
+L??CBAPy?mks~? noncover 26 edges 2-connected
+L??CBAPy?mhs~? noncover 26 edges 2-connected
+L??CBAPuFGLSEq noncover 24 edges
+L??CBAPuFGHsEq noncover 24 edges 2-connected
+L??CBAPuFGBXZg noncover 25 edges 2-connected
+L??CBAPScYde~? noncover 25 edges 2-connected
+L??CBAPEswHsxC noncover 24 edges 2-connected
+L??CBAPEsw[aZg noncover 25 edges 2-connected
+L??CBAPEqT^?hE noncover 24 edges
+L??CBAPQnG^?Eq noncover 24 edges
+L??CBAPQnGZ_Eq noncover 24 edges 2-connected
+L??CBAPQnGBX~? noncover 25 edges 2-connected
+L??CB?Xs?]cu~? noncover 25 edges 2-connected
+L??CB?Xs?]cu^_ noncover 25 edges 2-connected
+L??CB?XdUH^?Ie noncover 24 edges 2-connected
+L??CB?XdUHN_Ie noncover 24 edges 2-connected
+L??CBAXtFOKsDq noncover 25 edges 2-connected
+L??CBAXDrLZ_yC noncover 26 edges 2-connected
+L??CBAXDrLN_yC noncover 26 edges 2-connected
+L??CBAXDrLNOyC noncover 26 edges 2-connected
+L??CBAXDrL\A~? noncover 27 edges 2-connected
+L??CFBOy?^Ds^_ cover    27 edges 2-connected
+L??CFBOY_^Ds~? cover    27 edges 2-connected
+L??CFBOEuoJOBw cover    24 edges
+L??CFBOEuoNOBw cover    25 edges
+L??CFBOEuoJoBw cover    25 edges
+L??CFBOEuo@{^_ cover    26 edges 2-connected
+L??CFBOEvoNOBw cover    26 edges
+L??CFBOEuwNOBw cover    26 edges 2-connected
+L??CFBOEq{^?Bw cover    26 edges 2-connected
+L??CFBOEo^^?^_ cover    27 edges 2-connected
+L??CFBOEo^Z_^_ cover    27 edges 2-connected
+L??CFBOEo^^_^_ cover    28 edges 2-connected
+L??CFBOBw}^?^_ cover    28 edges 2-connected
+L??CFBOBw}Z_^_ cover    28 edges 2-connected
+L??CFBOBw}NO~? cover    28 edges 2-connected
+L??CFBOBw}Jo~? cover    28 edges 2-connected
+L??CFBOBw}No~? cover    29 edges 2-connected
+L??CFBo}?}JoBw cover    28 edges 2-connected
+L??CFBov?}NOBw cover    28 edges 2-connected
+L??CFBov?}JoBw cover    28 edges 2-connected
+L??CFBW{AsBwBs cover    26 edges 2-connected
+L??CFBW{A{BwBs cover    27 edges 2-connected
+L??CFBW{?uJOBs cover    25 edges
+L??CFBW{?uNOBs cover    26 edges
+L??CFBW{?uJoBs cover    26 edges 2-connected
+L??CFBW{?}NOBs cover    27 edges 2-connected
+L??CFBW{?]bw^_ cover    28 edges 2-connected
+L??CF?Z{FoNOBs cover    27 edges
+L??CF?Z{FoJoBs cover    27 edges 2-connected
+L??CF?Z{EwNOBs cover    27 edges 2-connected
+L??CF?Z{EwJoBs cover    27 edges 2-connected
+L??CF?Z{As^?Bs cover    26 edges
+L??CF?Z{AsZ_Bs cover    26 edges 2-connected
+L??CF?ZFvH]_^_ cover    29 edges 2-connected
+L??CF?ZFvHZ_^_ cover    29 edges 2-connected
+L??CF?ZFvH^_^_ cover    30 edges 2-connected
+L??EE?o{@e@}rI cover    26 edges 2-connected
+L??EDB_MfoB[N_ cover    26 edges
+L??EDB_MfgFoFw cover    27 edges 2-connected
+L??EDB_MfgB[N_ cover    26 edges 2-connected
+L??EDB_MfgA{N_ cover    26 edges 2-connected
+L??EDB_M`{^?Fw cover    27 edges 2-connected
+L??EDB_M`{^_Fw cover    28 edges 2-connected
+L??EDB_NfoFoFw cover    28 edges 2-connected
+L??EDB_N`{^_Fw cover    29 edges 2-connected
+L??ED@OrAq@{hI noncover 24 edges 2-connected
+L??ED@OK_}Hi}? noncover 24 edges 2-connected
+L??ED@OK_}Hi~? noncover 25 edges 2-connected
+L??ED@OEO]Cu~? noncover 24 edges 2-connected minimal
+L??ED@OEO}Cu|? noncover 24 edges 2-connected
+L??ED@OEO}Cu~? noncover 25 edges 2-connected
+L??ED@OEO^Cu~? noncover 25 edges 2-connected
+L??ED@OUOm]_Hk noncover 24 edges
+L??ED@OUOmCu~? noncover 25 edges 2-connected
+L??ED@OUO^\_hK noncover 25 edges 2-connected
+L??ED@OUTH`{~? noncover 26 edges 2-connected
+L??ED@OEuwDshK noncover 25 edges 2-connected
+L??ED@OEp\^?hK noncover 25 edges 2-connected
+L??ED@OEo^Z_hK noncover 25 edges 2-connected
+L??ED@OEtHds~? noncover 26 edges 2-connected
+L??ED@OEtH`{~? noncover 26 edges 2-connected
+L??ED@OBqq\_Hi noncover 24 edges 2-connected
+L??ED@OBqqCt~? noncover 25 edges 2-connected
+L??ED?WK_uHi}? noncover 23 edges
+L??ED?WK_uHi~? noncover 24 edges 2-connected
+L??ED?WK_}]_RS noncover 24 edges 2-connected
+L??ED?WK_}Hi}? noncover 24 edges 2-connected
+L??ED?WK_}Hi~? noncover 25 edges 2-connected
+L??ED?WKaQbW}? noncover 22 edges
+L??ED?WKaQbW~? noncover 23 edges
+L??ED?WKaQbw}? noncover 23 edges
+L??ED?WKaQbw~? noncover 24 edges 2-connected
+L??ED?WKaJbw|? noncover 24 edges 2-connected
+L??ED?WKaJbw~? noncover 25 edges 2-connected
+L??ED?WH_mII|? noncover 22 edges
+L??ED?WH_mII~? noncover 23 edges 2-connected
+L??ED?WH_mJI|? noncover 23 edges 2-connected
+L??ED?WH_mJI~? noncover 24 edges 2-connected
+L??ED?WH_}JI|? noncover 24 edges 2-connected
+L??ED?WH_}JI~? noncover 25 edges 2-connected
+L??ED?WDps]_PY noncover 24 edges 2-connected
+L??ED?WDpsGl~? noncover 25 edges 2-connected
+L??ED?WHg}]_US noncover 25 edges 2-connected
+L??ED?WHiqbw~? noncover 26 edges 2-connected
+L??ED@WHg}]_US noncover 26 edges 2-connected
+L??ED@WHiqbw~? noncover 27 edges 2-connected
+L??EDBW{AqBgBs cover    25 edges 2-connected minimal
+L??EDBW{AqBWBs cover    25 edges
+L??EDBW{AqBwBs cover    26 edges 2-connected
+L??EDBW{Aq@yVO cover    26 edges 2-connected
+L??EDBW{AYJgBs cover    26 edges 2-connected
+L??EDBW{?uJgBs cover    26 edges 2-connected
+L??EDBWl@kBwQU noncover 26 edges 2-connected
+L??EDBWUVgBwHk noncover 27 edges 2-connected
+L??EDBWUTwBwHk noncover 27 edges 2-connected
+L??ED?qwBoHkFo noncover 24 edges 2-connected
+L??ED?qwBoHkEs noncover 24 edges
+L??ED?qwBoHkFs noncover 25 edges 2-connected
+L??ED?qwFoHkFs noncover 26 edges 2-connected
+L??ED?qwFoBYRW noncover 25 edges
+L??ED?qwBwBwRW noncover 25 edges 2-connected
+L??ED?qwBwHkFs noncover 26 edges 2-connected
+L??ED?qwBwBYRW noncover 25 edges 2-connected
+L??ED?qw@{^?Fs cover    26 edges 2-connected
+L??ED?qw@{^_Fs cover    27 edges 2-connected
+L??ED?qwAR^?Es noncover 24 edges
+L??ED?qwAR^?Fs noncover 25 edges
+L??ED?qwARN_Fo noncover 24 edges 2-connected
+L??ED?qwARN_Es noncover 24 edges
+L??ED?qwARN_Fs noncover 25 edges 2-connected
+L??ED?qwAR^_Fs noncover 26 edges 2-connected
+L??ED?qwAZ^_Fs noncover 27 edges 2-connected
+L??ED?q{?}Hk}? noncover 26 edges 2-connected
+L??ED?q{?}Hkv? noncover 26 edges 2-connected
+L??ED?q{?}Hk~? noncover 27 edges 2-connected
+L??ED?qyDoBWRW noncover 24 edges
+L??ED?qyDoBwRW noncover 25 edges 2-connected
+L??ED?qyBoBWRW noncover 24 edges
+L??ED?qyBoHkFo noncover 25 edges 2-connected
+L??ED?qyBgAwRW noncover 24 edges 2-connected
+L??ED?qyBgGkFo noncover 24 edges 2-connected
+L??ED?qyBgGkDs noncover 24 edges
+L??ED?qyBgHkFo noncover 25 edges 2-connected
+L??ED?qyFgHkFo noncover 26 edges 2-connected
+L??ED?qyAZV_Fo noncover 26 edges 2-connected
+L??ED?qyAZFoDs noncover 26 edges 2-connected
+L??ED?qyAZBw}? noncover 26 edges 2-connected
+L??ED?qyAZBw^? noncover 26 edges 2-connected
+L??ED?qyAZBw~? noncover 27 edges 2-connected
+L??ED?qUF_BwRW noncover 24 edges 2-connected
+L??ED?qU?}Hk}? noncover 25 edges 2-connected
+L??ED?qU?}Hk|? noncover 25 edges 2-connected
+L??ED?qU?}Hk~? noncover 26 edges 2-connected
+L??ED?quF_BWRW noncover 24 edges
+L??ED?quF_HkFo noncover 25 edges 2-connected
+L??ED?qu?}V_RW noncover 26 edges 2-connected
+L??ED?qu?}Hk}? noncover 26 edges 2-connected
+L??ED?qu?}Hk|? noncover 26 edges 2-connected
+L??ED?qu?}Hk~? noncover 27 edges 2-connected
+L??ED?qR?uHK}? noncover 23 edges
+L??ED?qR?uHK~? noncover 24 edges 2-connected
+L??ED?qR?uHk}? noncover 24 edges 2-connected
+L??ED?qR?uHk~? noncover 25 edges 2-connected
+L??ED?qR?}Hk}? noncover 25 edges 2-connected
+L??ED?qR?}Hk~? noncover 26 edges 2-connected
+L??ED?qRARBw}? noncover 24 edges 2-connected
+L??ED?qRARBw|? noncover 24 edges 2-connected minimal
+L??ED?qRARBw~? noncover 25 edges 2-connected
+L??ED?qrDoBWRW noncover 24 edges 2-connected
+L??ED?qrDoBwPY noncover 25 edges 2-connected
+L??ED?qrDoGkFo noncover 24 edges 2-connected minimal
+L??ED?qrDoHkFo noncover 25 edges 2-connected
+L??ED?qr?}^?RW noncover 26 edges 2-connected
+L??ED?qr?}V_RW noncover 26 edges 2-connected
+L??ED?qr?}Hk~? noncover 27 edges 2-connected
+L??ED?qj?}Hk}? noncover 26 edges 2-connected
+L??ED?qj?}Hk~? noncover 27 edges 2-connected
+L??ED?qZ?}Hk}? noncover 26 edges 2-connected
+L??ED?qZ?}Hk~? noncover 27 edges 2-connected
+L??ED?qVF_BwRW noncover 25 edges 2-connected
+L??ED?qV?}Hk}? noncover 26 edges 2-connected
+L??ED?qV?}Hk~? noncover 27 edges 2-connected
+L??ED?qN_}Hk~? noncover 28 edges 2-connected
+L??ED?qSO}Hk~? noncover 26 edges 2-connected
+L??ED?qQQZBw~? noncover 26 edges 2-connected
+L??ED?qUO}Hk~? noncover 27 edges 2-connected
+L??ED?qRQZBw~? noncover 27 edges 2-connected
+L??ED?qEv_Z_RW noncover 25 edges 2-connected
+L??ED?qEv_N_RW noncover 25 edges 2-connected
+L??ED?qEv_Hk}? noncover 25 edges
+L??ED?qEv_Hk~? noncover 26 edges 2-connected
+L??ED?qEvOHk}? noncover 25 edges
+L??ED?qEvOHkn? noncover 25 edges 2-connected
+L??ED?qEvOHk^? noncover 25 edges 2-connected
+L??ED?qEvOHk~? noncover 26 edges 2-connected
+L??ED?qEvOHkN_ noncover 25 edges 2-connected
+L??ED?qEuoHk}? noncover 25 edges
+L??ED?qEuoHk|? noncover 25 edges 2-connected
+L??ED?qEuoHk~? noncover 26 edges 2-connected
+L??ED?qEvGHk}? noncover 25 edges 2-connected
+L??ED?qEvGHkn? noncover 25 edges 2-connected
+L??ED?qEvGHk^? noncover 25 edges 2-connected
+L??ED?qEvGHk~? noncover 26 edges 2-connected
+L??ED?qEugHk}? noncover 25 edges 2-connected
+L??ED?qEugHkn? noncover 25 edges 2-connected
+L??ED?qEugHk~? noncover 26 edges 2-connected
+L??ED?qEtg^?QY noncover 25 edges
+L??ED?qEtgZ_RW noncover 25 edges 2-connected
+L??ED?qEtgZ_QY noncover 25 edges 2-connected
+L??ED?qEtgHk}? noncover 25 edges 2-connected
+L??ED?qEtgHk~? noncover 26 edges 2-connected
+L??ED?qEtgHL~? noncover 26 edges 2-connected
+L??ED?qErgHk}? noncover 25 edges 2-connected
+L??ED?qErgHk~? noncover 26 edges 2-connected
+L??ED?qEvgV_RW noncover 26 edges 2-connected
+L??ED?qEvgHk}? noncover 26 edges 2-connected
+L??ED?qEvgHkv? noncover 26 edges 2-connected
+L??ED?qEvgHk^? noncover 26 edges 2-connected
+L??ED?qEvgHk~? noncover 27 edges 2-connected
+L??ED?qEvgHkN_ noncover 26 edges 2-connected
+L??ED?qEuWHk}? noncover 25 edges 2-connected
+L??ED?qEuWHkn? noncover 25 edges 2-connected
+L??ED?qEuWHk~? noncover 26 edges 2-connected
+L??ED?qErWHk}? noncover 25 edges 2-connected
+L??ED?qErWHk~? noncover 26 edges 2-connected
+L??ED?qEp{Hk~? noncover 27 edges 2-connected
+L??ED?qEp{[a~? cover    27 edges 2-connected
+L??ED?qEqY^?RW noncover 25 edges 2-connected
+L??ED?qEqYHk~? noncover 26 edges 2-connected
+L??ED?qEqyHk~? noncover 27 edges 2-connected
+L??ED?qEo}Hk~? noncover 27 edges 2-connected
+L??ED?qEqR]?}? noncover 24 edges
+L??ED?qEqR]?v? noncover 24 edges
+L??ED?qEqR]?~? noncover 25 edges
+L??ED?qEqR^?}? noncover 25 edges
+L??ED?qEqR^?~? noncover 26 edges
+L??ED?qEqR^?Fo noncover 25 edges
+L??ED?qEqR[_}? noncover 24 edges
+L??ED?qEqR[_^? noncover 24 edges 2-connected
+L??ED?qEqR[_~? noncover 25 edges 2-connected
+L??ED?qEqRY_}? noncover 24 edges
+L??ED?qEqRY_~? noncover 25 edges 2-connected
+L??ED?qEqR]_}? noncover 25 edges
+L??ED?qEqR]_v? noncover 25 edges 2-connected
+L??ED?qEqR]_~? noncover 26 edges 2-connected
+L??ED?qEqR^_~? noncover 27 edges 2-connected
+L??ED?qEqZ^?}? noncover 26 edges
+L??ED?qEqZ^?~? noncover 27 edges 2-connected
+L??ED?qEqZ^?N_ noncover 26 edges 2-connected
+L??ED?qEqZ^?RW noncover 26 edges 2-connected
+L??ED?qEqZ\_}? noncover 26 edges 2-connected
+L??ED?qEqZ\_^? noncover 26 edges 2-connected
+L??ED?qEqZ\_~? noncover 27 edges 2-connected
+L??ED?qEqZ\_N_ noncover 26 edges 2-connected
+L??ED?qEqZZ_}? noncover 26 edges 2-connected
+L??ED?qEqZZ_~? noncover 27 edges 2-connected
+L??ED?qEqZ^_~? noncover 28 edges 2-connected
+L??ED?qEqZHk~? noncover 27 edges 2-connected
+L??ED?qFo}Hk~? noncover 28 edges 2-connected
+L??ED?qFqZ^?}? noncover 27 edges 2-connected
+L??ED?qFqZ^?|? noncover 27 edges 2-connected
+L??ED?qFqZ^?~? noncover 28 edges 2-connected
+L??ED?qFqZ\_}? noncover 27 edges 2-connected
+L??ED?qFqZ\_n? noncover 27 edges 2-connected
+L??ED?qFqZ\_^? noncover 27 edges 2-connected
+L??ED?qFqZ\_~? noncover 28 edges 2-connected
+L??ED?qFqZZ_}? noncover 27 edges 2-connected
+L??ED?qFqZZ_~? noncover 28 edges 2-connected
+L??ED?qFqZ^_~? noncover 29 edges 2-connected
+L??ED?qFqZJg~? noncover 28 edges 2-connected
+L??ED?yx?ufo~? cover    28 edges 2-connected
+L??ED?yMfG^?Eq cover    26 edges
+L??ED?yMfGV_Eq cover    26 edges 2-connected
+L??ED?]{@{^?Bs cover    27 edges 2-connected
+L??ED?]{@{V_Bs cover    27 edges 2-connected
+L??ED?]{?]fo~? cover    28 edges 2-connected
+L??ED?]Mf_^?Bq cover    26 edges 2-connected
+L??ED?]Mf_V_Bq cover    26 edges 2-connected
+L??ED?Z{EwJgBs cover    27 edges 2-connected
+L??ED?ZMf_^?Bq cover    26 edges
+L??ED?ZMf_V_Bq cover    26 edges 2-connected
+L??ED?ZLeoU_QT noncover 25 edges 2-connected
+L??ED?ZLdg^?QU noncover 26 edges 2-connected
+L??ED?ZLdgZ_QU noncover 26 edges 2-connected
+L??ED?ZLfHFo~? cover    28 edges 2-connected
+L??ED?ZLfHBw~? cover    28 edges 2-connected
+L??ED?ZN`{[c~? cover    29 edges 2-connected
+L??ED?ZDp{[c~? cover    28 edges 2-connected
+L??ED?ZFp{[c~? cover    29 edges 2-connected
+L??EFB_}@{FoFw cover    29 edges 2-connected
+L??EFB_K`{^?Fw cover    27 edges 2-connected
+L??EFB_K`{^_Fw cover    28 edges 2-connected
+L??EFB_MfoB[N_ cover    27 edges
+L??EFB_MfgFoFw cover    28 edges 2-connected
+L??EFB_MfgB[N_ cover    27 edges 2-connected
+L??EFB_MfgA{N_ cover    27 edges 2-connected
+L??EFB_M`{^?Fw cover    28 edges 2-connected
+L??EFB_M`{^_Fw cover    29 edges 2-connected
+L??EFB_N`{^_Fw cover    30 edges 2-connected
+L??EFBoF`{V_Bw cover    28 edges 2-connected
+L??EFBoFtwFoBw cover    29 edges 2-connected
+L??EFAw{@sBoBs cover    26 edges 2-connected
+L??EFAw{@sBwBs cover    27 edges 2-connected
+L??EFAw{@[FoBs cover    27 edges 2-connected
+L??EFAw{?{FoBs cover    27 edges 2-connected
+L??EFAw{@{BwBs cover    28 edges 2-connected
+L??EFAw{?uFoBs cover    27 edges 2-connected
+L??EFA[f?u^?WM cover    27 edges 2-connected
+L??EFA[f?u]_WM cover    27 edges 2-connected
+L??EF?y{?}^?Bs cover    28 edges 2-connected
+L??EF?y{?}V_Bs cover    28 edges 2-connected
+L??EF?yx?ufo~? cover    29 edges 2-connected
+L??EF?]Mf_^?Bq cover    27 edges 2-connected
+L??EF?]Mf_V_Bq cover    27 edges 2-connected
+L??E@b_j@s@{pQ noncover 25 edges 2-connected
+L??E@b_M_^\_pS noncover 26 edges 2-connected
+L??E@b_M_^V_pS noncover 26 edges 2-connected
+L??E@b_MeI`{~? noncover 27 edges 2-connected
+L??E@_qBp{]ArW cover    27 edges 2-connected minimal
+L??E@_iwEJ@yz? noncover 25 edges
+L??E@_iwEJ@yn? noncover 25 edges 2-connected
+L??E@_iwEJ@y~? noncover 26 edges 2-connected
+L??E@_isCJ@yn? noncover 24 edges 2-connected
+L??E@_isCJ@y~? noncover 25 edges 2-connected
+L??E@_is?]v_pW noncover 25 edges 2-connected
+L??E@_is?]wk~? noncover 26 edges 2-connected
+L??E@_ikDWWkBs noncover 24 edges 2-connected
+L??E@_ikCJ\_Bs noncover 24 edges 2-connected
+L??E@_ikCJV_Bs noncover 24 edges
+L??E@_ikCJ@y~? noncover 25 edges 2-connected
+L??E@_ik?]v_pW noncover 25 edges 2-connected
+L??E@_ik?]wkz? noncover 25 edges 2-connected
+L??E@_ik?]wk~? noncover 26 edges 2-connected
+L??E@_ikAJ`y~? noncover 26 edges 2-connected
+L??E@_imF_YcP[ cover    25 edges 2-connected minimal
+L??E@_imEh]_P[ cover    26 edges 2-connected
+L??E@_ijF_WkBq noncover 25 edges 2-connected
+L??E@_iBsJ\_{C noncover 25 edges 2-connected
+L??E@_iBsJ\_[E noncover 25 edges 2-connected
+L??E@_iBsJ]A~? noncover 26 edges 2-connected
+L??E@_iBuJ\_{C noncover 26 edges 2-connected
+L??E@_iBuJV_{C noncover 26 edges 2-connected
+L??E@_iBuJV_sK noncover 26 edges 2-connected
+L??E@_iBv_wk~? noncover 27 edges 2-connected
+L??E@_iBu`wk~? noncover 27 edges 2-connected
+L??E@_idHk^?QU noncover 25 edges 2-connected
+L??E@_idHk\_QU noncover 25 edges 2-connected
+L??E@_i`\W]?Bp noncover 24 edges 2-connected
+L??E@_i`]hNA~? cover    27 edges 2-connected
+L??E@_MMd`\_PU noncover 25 edges 2-connected
+L??E@_MaPkmE~? noncover 26 edges 2-connected
+L??E@_NMdWWi{G noncover 26 edges 2-connected
+L??E@_NMeI|_{G noncover 27 edges 2-connected
+L??E@_NMeI}C~? noncover 28 edges 2-connected
+L??EDb_E_^Fo~? cover    27 edges 2-connected
+L??EDb_M_^V_Fg cover    27 edges 2-connected
+L??EDb_M_^Fo~? cover    28 edges 2-connected
+L??EDb_M_^Bs~? cover    28 edges 2-connected
+L??EDb_J`s@{~? cover    27 edges 2-connected
+L??EDb_J`{@{~? cover    28 edges 2-connected
+L??EDb_F`sV_Bw cover    26 edges 2-connected
+L??EDb_F`s@{~? cover    27 edges 2-connected
+L??EDb_F_^Fo~? cover    28 edges 2-connected
+L??EDb_N_^Fo~? cover    29 edges 2-connected
+L??EDb_Bw|Fo~? cover    29 edges 2-connected
+L??EDaoM_^\_P[ noncover 27 edges 2-connected
+L??EDagBuWFOPX noncover 25 edges 2-connected
+L??EDagBps\_PY noncover 26 edges 2-connected
+L??EDagBpsZ_PY noncover 26 edges 2-connected
+L??EDaw{@s@yN_ cover    27 edges 2-connected
+L??ED_mMf_^?Bq cover    27 edges 2-connected
+L??ED_mMf_\_Bq cover    27 edges 2-connected
+L??E@f_k?\xgRS cover    26 edges 2-connected
+L??E@f_{?ZfoFg cover    27 edges 2-connected
+L??E@fGyDoFoDk cover    26 edges 2-connected
+L??E@egwFgAuN_ cover    26 edges 2-connected
+L??E@egw?l~?N_ cover    26 edges 2-connected
+L??E@egw?lv_N_ cover    26 edges 2-connected
+L??E@egw?lfo~? cover    27 edges 2-connected
+L??E@egMfWXgP[ cover    27 edges 2-connected
+L??E@egMeQ\?P[ cover    25 edges
+L??E@egMeQ^?P[ cover    26 edges
+L??E@egMeQ\_P[ cover    26 edges 2-connected
+L??E@egMeY^?P[ cover    27 edges 2-connected
+L??E@eKJcY^?SM noncover 26 edges 2-connected
+L??E@cymEY^?P[ cover    28 edges 2-connected
+L??E@cymEY\_P[ cover    28 edges 2-connected
+L??E@cyqVOV?De cover    26 edges
+L??E@cyqVO^?De cover    27 edges
+L??E@cyqVOV_De cover    27 edges 2-connected
+L??E@cypP{Xg~? cover    29 edges 2-connected
+L??E@cyrUYFo~? cover    30 edges 2-connected
+L??E@cypX{Xg~? cover    30 edges 2-connected
+L??E@cmqTWXgN_ cover    27 edges 2-connected
+L??E@cmqP{Xg~? cover    29 edges 2-connected
+L??E@cmbTW]?SM noncover 26 edges 2-connected
+L??E@cmbTW^?SM noncover 27 edges 2-connected
+L??E@cmbP{Xg~? cover    29 edges 2-connected
+L??E@cmrUYFo~? cover    30 edges 2-connected
+L??E@c}NeYXg~? cover    31 edges 2-connected
+L?AA@B_uBgBsaq noncover 24 edges 2-connected
+L?AA@B_uBgBkaq noncover 24 edges 2-connected
+L?AA@B_uBgPXFw noncover 25 edges 2-connected
+L?AA@B_\FoBsas noncover 25 edges 2-connected
+L?AA@B_\DsA{as noncover 25 edges 2-connected
+L?AA@B_\@[BksQ noncover 24 edges 2-connected
+L?AA@B_\@[A{sQ noncover 24 edges
+L?AA@B_\@[YHFw noncover 25 edges 2-connected
+L?AA@B_\?|VOas noncover 25 edges 2-connected
+L?AA@B_\?|ZGas noncover 25 edges 2-connected
+L?AA@B_\CU~?Fw noncover 26 edges 2-connected
+L?AA@B_\CUvOFw noncover 26 edges 2-connected
+L?AA@B_HbgBksS noncover 23 edges
+L?AA@B_HbgBkuS noncover 24 edges 2-connected
+L?AA@B_HbgA{sS noncover 23 edges
+L?AA@B_HbgA{uS noncover 24 edges
+L?AA@B_HbgB{uS noncover 25 edges 2-connected
+L?AA@B_HbwB{uS noncover 26 edges 2-connected
+L?AA@B_H_zN_uS noncover 25 edges 2-connected
+L?AA@B_H_zYI^? noncover 24 edges 2-connected
+L?AA@B_H_nN_uS noncover 25 edges 2-connected
+L?AA@B_H_nYI^? noncover 24 edges
+L?AA@BOyBgDsaq noncover 24 edges 2-connected
+L?AA@BOmCUDs\A noncover 24 edges 2-connected
+L?AA@BOXFODsec noncover 23 edges
+L?AA@BOXFODses noncover 24 edges 2-connected
+L?AA@BOXBoDsec noncover 23 edges
+L?AA@BOXBoDses noncover 24 edges 2-connected
+L?AA@BOXFoDsec noncover 24 edges
+L?AA@BOXFoDsas noncover 24 edges 2-connected
+L?AA@BOXFoDses noncover 25 edges 2-connected
+L?AA@BOXAwDsec noncover 23 edges
+L?AA@BOXAwDses noncover 24 edges 2-connected
+L?AA@BOXAw@{ec noncover 23 edges 2-connected
+L?AA@BOXAw@{es noncover 24 edges 2-connected
+L?AA@BOXBwDsec noncover 24 edges
+L?AA@BOXBwDses noncover 25 edges 2-connected
+L?AA@BOXBw@{ec noncover 24 edges 2-connected
+L?AA@BOXBw@{es noncover 25 edges 2-connected
+L?AA@BOXAi@{cs noncover 23 edges
+L?AA@BOXAi@{es noncover 24 edges 2-connected
+L?AA@BOXAy@{ec noncover 24 edges 2-connected
+L?AA@BOXAy@{cs noncover 24 edges 2-connected
+L?AA@BOXAy@{es noncover 25 edges 2-connected
+L?AA@BOX?\N_ec noncover 23 edges
+L?AA@BOX?\N_es noncover 24 edges 2-connected
+L?AA@BOX?\Jgec noncover 23 edges 2-connected
+L?AA@BOX?\Jges noncover 24 edges 2-connected
+L?AA@BOX@\Jgec noncover 24 edges 2-connected
+L?AA@BOX@\Jges noncover 25 edges 2-connected
+L?AA@BOX?NIgcs noncover 22 edges
+L?AA@BOX?NIges noncover 23 edges
+L?AA@BOX?NJgcs noncover 23 edges
+L?AA@BOX?NJges noncover 24 edges 2-connected
+L?AA@BORFOUQJg noncover 23 edges
+L?AA@BORBoDskc noncover 23 edges
+L?AA@BORFoDskc noncover 24 edges
+L?AA@BOR@LM_kc noncover 22 edges
+L?AA@BOR@LN_kc noncover 23 edges
+L?AA@BOZEq@{cs noncover 25 edges 2-connected
+L?AA@BOZAi@{cs noncover 24 edges 2-connected
+L?AA@BOZAy@{cs noncover 25 edges 2-connected
+L?AA@BOHjgVOaq noncover 24 edges 2-connected
+L?AA@BOHiYM_ka noncover 23 edges
+L?AA@BoZ?^Focs noncover 26 edges 2-connected
+L?AA@BoLbW@{qS noncover 25 edges 2-connected
+L?AA@BW\AYPYka noncover 25 edges 2-connected
+L?AADB_\FoJgFw cover    27 edges 2-connected
+L?AADB_\Ai^?Fw cover    26 edges 2-connected
+L?AADB_\AiBk}? cover    25 edges
+L?AADB_\AYBska noncover 25 edges 2-connected
+L?AADB_\AYA{ka noncover 25 edges
+L?AADB_\AYUPFw noncover 26 edges 2-connected
+L?AADB_KfoB[RS noncover 25 edges 2-connected
+L?AADB_KfoHiFg noncover 25 edges 2-connected
+L?AADB_KfoHiFw noncover 26 edges 2-connected
+L?AADB_KbgGiFg noncover 23 edges
+L?AADB_KbgGiDw noncover 23 edges
+L?AADB_KbgGiFw noncover 24 edges
+L?AADB_KbgHiFg noncover 24 edges 2-connected
+L?AADB_KbgHiDw noncover 24 edges
+L?AADB_KbgHiFw noncover 25 edges 2-connected
+L?AADB_K_lM_PS noncover 22 edges
+L?AADB_K_lM_RS noncover 23 edges
+L?AADB_K_lGi^? noncover 23 edges
+L?AADB_K_lHi^? noncover 24 edges 2-connected
+L?AADB_K_vHi^? noncover 25 edges 2-connected
+L?AADB_KaYn_Fg noncover 25 edges 2-connected
+L?AADB_KaYn_Dw noncover 25 edges 2-connected
+L?AADB_KaYn_Fw noncover 26 edges 2-connected
+L?AADB_HbgJIDw noncover 24 edges
+L?AADB_HbgJIFw noncover 25 edges 2-connected
+L?AADB_HbwJIDw noncover 25 edges 2-connected
+L?AADB_HbwJIFw noncover 26 edges 2-connected
+L?AADB_SRoB[ic noncover 24 edges
+L?AADB_SRoB[Jc noncover 24 edges 2-connected
+L?AADB_SRoTQFw noncover 25 edges 2-connected
+L?AADB_SRoDqFw noncover 25 edges 2-connected
+L?AADB_SVoTQFw noncover 26 edges 2-connected
+L?AADB_SVoDqEw noncover 25 edges 2-connected
+L?AADB_SVoDqFw noncover 26 edges 2-connected
+L?AADB_SRgDqDw noncover 24 edges
+L?AADB_SRgDqFw noncover 25 edges 2-connected
+L?AADB_SRwDqEw noncover 25 edges 2-connected
+L?AADB_SRwDqDw noncover 25 edges 2-connected
+L?AADB_SRwDqFw noncover 26 edges 2-connected
+L?AADB_TRoBsic noncover 25 edges 2-connected
+L?AADB_TRoB[ic noncover 25 edges 2-connected
+L?AADB_TRoTQFw noncover 26 edges 2-connected
+L?AADB_TVoN_Fw cover    27 edges 2-connected
+L?AADB_TVoBsic noncover 26 edges 2-connected
+L?AADB_TVoB[ic noncover 26 edges 2-connected
+L?AADB_TRwBsic noncover 26 edges 2-connected
+L?AADB_TRwB[ic noncover 26 edges 2-connected
+L?AADB_TO^N_ic noncover 26 edges 2-connected
+L?AADB_TTSn_Fw noncover 27 edges 2-connected
+L?AADB_VRw^?Fw cover    28 edges 2-connected
+L?AAD@O{Ai?}gi cover    24 edges
+L?AAD@O{Ai?}ii cover    25 edges
+L?AAD@O{Ai@}ii cover    26 edges 2-connected
+L?AADBOXBwDsec noncover 25 edges 2-connected
+L?AADBOXBw@{ec noncover 25 edges 2-connected
+L?AADBOXAyDsec noncover 25 edges 2-connected
+L?AADBOKfOHiJg noncover 24 edges 2-connected
+L?AADBOKaYds}? noncover 25 edges 2-connected
+L?AADBOkbgDsRS noncover 25 edges 2-connected
+L?AADBOk`LN_RS noncover 25 edges 2-connected
+L?AADBOe_VJgXE noncover 25 edges 2-connected
+L?AADBOUTs@{Hk noncover 26 edges 2-connected
+L?AADBOUOmUOHk noncover 24 edges
+L?AADBOUO]VOHk noncover 25 edges 2-connected
+L?AADBOUO}VOHk noncover 26 edges 2-connected
+L?AAD?oyCTHk\A noncover 24 edges 2-connected
+L?AAD?oXAZ^?ak noncover 24 edges 2-connected
+L?AAD?oTCT~?RW noncover 24 edges 2-connected
+L?AAD?oqLs@{Lc noncover 25 edges 2-connected
+L?AADAom@wBgBW cover    23 edges
+L?AADAom@wBgRW cover    24 edges
+L?AADAom@wJgRW cover    25 edges
+L?AADAom@wJgBw cover    25 edges 2-connected
+L?AADAomBwHkVO cover    26 edges
+L?AADAomBwHkFo cover    26 edges 2-connected
+L?AADAomBw@{VO cover    26 edges 2-connected
+L?AADAom?yN_RW cover    25 edges
+L?AADAom?yN_Bw cover    25 edges 2-connected
+L?AADAo}AZN_Fo cover    27 edges 2-connected
+L?AADAo}AZFoFo cover    27 edges 2-connected
+L?AADAo}?^N_VO cover    27 edges 2-connected
+L?AADAo}?^N_Fo cover    27 edges 2-connected
+L?AADAo}?^FoVO cover    27 edges 2-connected
+L?AADAoNFoHkVO cover    26 edges
+L?AADAoNFoHkFo cover    26 edges 2-connected
+L?AADAoNFo@{VO cover    26 edges 2-connected
+L?AADAoNFo@{Fo cover    26 edges 2-connected
+L?AADAoN?y^?RW cover    25 edges
+L?AADAoN?y^?Bw cover    25 edges 2-connected
+L?AAD@o{AiVOai cover    25 edges 2-connected minimal
+L?AAD@oTBW@{ic noncover 24 edges 2-connected
+L?AAD@oT@w@{ic noncover 24 edges 2-connected minimal
+L?AAD@oT@k@{ic noncover 24 edges 2-connected
+L?AAD@oT?^TQ^? noncover 25 edges 2-connected
+L?AAD@oT?^TQN_ noncover 25 edges 2-connected
+L?AAD@oIbw@{TS noncover 25 edges 2-connected
+L?AAD@oibW@{TS noncover 25 edges 2-connected
+L?AAD@oi`w@{TS noncover 25 edges 2-connected
+L?AAD@oibw@{TS noncover 26 edges 2-connected
+L?AAD@oi`k?{TS noncover 24 edges
+L?AAD@oi`k@{TS noncover 25 edges 2-connected
+L?AAD@oi`{@{TS noncover 26 edges 2-connected
+L?AAD@oHbwJIBw noncover 25 edges 2-connected
+L?AAD@oHdsJIBw noncover 25 edges 2-connected
+L?AAD@oH`{JIBw noncover 25 edges 2-connected
+L?AAD@oH_VJIm_ noncover 24 edges 2-connected
+L?AAD@oH_VJIN_ noncover 24 edges 2-connected
+L?AAD@o@yiFoia noncover 25 edges 2-connected
+L?AADBo}@{BwBw cover    28 edges 2-connected
+L?AADBo}AyFoBw cover    28 edges 2-connected
+L?AADBo\?}JgA{ cover    27 edges 2-connected
+L?AADBokbgIgRS cover    25 edges
+L?AADBokbgJgRS cover    26 edges 2-connected
+L?AADBokaiN_RS cover    26 edges 2-connected
+L?AADBoibWIiBw noncover 26 edges 2-connected
+L?AADBoi`w@{TS noncover 26 edges 2-connected
+L?AADBoi_^N_TS noncover 27 edges 2-connected
+L?AADBoTRgVOae cover    26 edges 2-connected
+L?AADBoVTsFoBw cover    28 edges 2-connected
+L?AADBoDrgJgyC cover    26 edges 2-connected
+L?AAD@W{AY?}gi cover    25 edges 2-connected minimal
+L?AAD@Wgn_Ii@y cover    25 edges
+L?AADBWkaqAwHi noncover 25 edges 2-connected
+L?AADBWkaqBwHi noncover 26 edges 2-connected
+L?AADBWUTsBwHk noncover 27 edges 2-connected
+L?AADAw{@wBgBs cover    25 edges 2-connected
+L?AADAw{@wJgBs cover    26 edges 2-connected
+L?AADAw{@wBwBs cover    26 edges 2-connected
+L?AADAw{BwJgBs cover    27 edges 2-connected
+L?AADAw{@{JgBs cover    27 edges 2-connected
+L?AADAw{@{BwBs cover    27 edges 2-connected
+L?AADAw{?yFoBs cover    26 edges 2-connected
+L?AADAw{?}N_Bs cover    27 edges 2-connected
+L?AAD@c{@kRSBs noncover 25 edges 2-connected
+L?AAD@c]DcB[RQ noncover 25 edges 2-connected
+L?AAD@cNDcB[RQ noncover 25 edges 2-connected
+L?AAD@ckfoB[RS noncover 26 edges 2-connected
+L?AAD@ckbwB[RS noncover 26 edges 2-connected
+L?AAD@ck`{B[RS noncover 26 edges 2-connected
+L?AAD?{{FoJgBs cover    27 edges 2-connected
+L?AAD?{{FoBwBs cover    27 edges 2-connected
+L?AAD?{{DsJgBs cover    27 edges 2-connected
+L?AAFBo}@{BwBw cover    29 edges 2-connected
+L?AAFBo\@wBwBw cover    27 edges 2-connected
+L?AAFBo\@kBwBw cover    27 edges 2-connected
+L?AAFBo\@{BwBw cover    28 edges 2-connected
+L?AAFBo\?yFoBw cover    27 edges 2-connected
+L?AAFBo\?mEoBw cover    26 edges
+L?AAFBo\?mFoBw cover    27 edges 2-connected
+L?AAFBoN?}N_Bw cover    28 edges 2-connected
+L?AAFBo^DsBwBw cover    29 edges 2-connected
+L?AAFAw{@wBwBs cover    27 edges 2-connected
+L?AAFAw{@sBwBs cover    27 edges 2-connected
+L?AAFAw{@{BwBs cover    28 edges 2-connected
+L?AAFAw{?uFOBs cover    26 edges 2-connected
+L?AAFAw{?uFoBs cover    27 edges 2-connected
+L?AAFAw{?}N_Bs cover    28 edges 2-connected
+L?AAF@ck@wAweg noncover 24 edges 2-connected
+L?AAF@ck@wRSFo noncover 25 edges 2-connected
+L?AAF@ck@wRSBs noncover 25 edges 2-connected
+L?AAF@ckBwBweg noncover 26 edges 2-connected
+L?AAF@ckBw@yeg noncover 26 edges 2-connected
+L?AAF@ck@kAwcg noncover 23 edges
+L?AAF@ck@kAweg noncover 24 edges
+L?AAF@ck@kBweg noncover 25 edges 2-connected
+L?AAF@ck@k@yeg noncover 25 edges 2-connected
+L?AAF@ck@{Bweg noncover 26 edges 2-connected
+L?AAF@c{DsB[eg cover    27 edges 2-connected
+L?AAF@c{@{Bweg noncover 27 edges 2-connected
+L?AAF@cm@wBweg noncover 26 edges 2-connected
+L?AAF@cm@{Bweg noncover 27 edges 2-connected
+L?AAF@cm?}N_eg noncover 27 edges 2-connected
+L?AAF@ck`wRSFo noncover 26 edges 2-connected
+L?AAF@ckctN_Fo noncover 27 edges 2-connected
+L?AAF@cFstVO^? noncover 28 edges 2-connected
+L?AAF@S{DoBwig noncover 26 edges 2-connected
+L?AAF@S{@wBwig noncover 26 edges 2-connected
+L?AAF@S{DcBwig noncover 26 edges 2-connected
+L?AAF@S{@sTSFo noncover 26 edges 2-connected
+L?AAF@S{@kTSFo noncover 26 edges 2-connected
+L?AAF@S{DTBw^? noncover 27 edges 2-connected
+L?AAF@S{DTBwN_ noncover 27 edges 2-connected
+L?AAF@Sy?}TS}? noncover 27 edges 2-connected
+L?AAF@Sy?}TS^? noncover 27 edges 2-connected
+L?AAF@SuDoBwig noncover 26 edges 2-connected
+L?AAF@Su@wBwig noncover 26 edges 2-connected
+L?AAF@SuDcBwig noncover 26 edges 2-connected
+L?AAF@SuDSBwig noncover 26 edges 2-connected
+L?AAF@Su@sTSFo noncover 26 edges 2-connected
+L?AAF@Su@kBwig noncover 26 edges 2-connected
+L?AAF@Su@[Bwig noncover 26 edges 2-connected
+L?AAF@Su?{TSFo noncover 26 edges 2-connected
+L?AAF@Su@TBwig noncover 26 edges 2-connected
+L?AAF@SuDTBw^? noncover 27 edges 2-connected
+L?AAF@SuDTBwN_ noncover 27 edges 2-connected
+L?AAF@SuDTBwig noncover 27 edges 2-connected
+L?AAF@SMF_Bwig noncover 25 edges 2-connected
+L?AAF@SM?]L_ig noncover 24 edges 2-connected
+L?AAF@SM?]TS^? noncover 25 edges 2-connected
+L?AAF@SM?}TS}? noncover 26 edges 2-connected
+L?AAF@SmDTBw^? noncover 27 edges 2-connected
+L?AAF@S]DoTSFo noncover 26 edges 2-connected
+L?AAF@S]DcTSFo noncover 26 edges 2-connected
+L?AAF@S]DSBwig noncover 26 edges 2-connected
+L?AAF@S]CsTSFo noncover 26 edges 2-connected
+L?AAF@S]@sBwig noncover 26 edges 2-connected
+L?AAF@S]?uTSFo noncover 26 edges 2-connected
+L?AAF@S]?mUOig noncover 25 edges 2-connected
+L?AAF@S]?mROig noncover 25 edges 2-connected
+L?AAF@S]?mFOig noncover 25 edges 2-connected
+L?AAF@S]?mVOig noncover 26 edges 2-connected
+L?AAF@S]?mBoig noncover 25 edges 2-connected
+L?AAF@S]?mFoig noncover 26 edges 2-connected
+L?AAF@S]?mSSm_ noncover 25 edges 2-connected
+L?AAF@S]?}TSm_ noncover 27 edges 2-connected
+L?AAF@S}?}TSN_ noncover 28 edges 2-connected
+L?AAF@SgboTSFo noncover 25 edges 2-connected
+L?AAF@SgbwBwig noncover 26 edges 2-connected
+L?AAF@ScdoBwZC noncover 25 edges 2-connected
+L?AAF@ScbWTSFo noncover 25 edges 2-connected
+L?AAF@Sc_]N_ig noncover 25 edges 2-connected
+L?AAF@Sc_]TSZC noncover 25 edges 2-connected
+L?AAF@ScdTN_Fo noncover 26 edges 2-connected
+L?AAF@ScdTLaFo noncover 26 edges 2-connected
+L?AAF@SKf_TSFo noncover 25 edges 2-connected
+L?AAF@SKeoBwig noncover 25 edges 2-connected
+L?AAF@SKboBwig noncover 25 edges 2-connected
+L?AAF@SKfoBwig noncover 26 edges 2-connected
+L?AAF@SkdTBw^? noncover 27 edges 2-connected
+L?AAF@Sa_mVO\C noncover 25 edges 2-connected
+L?AAF@SadTN_Fo noncover 26 edges 2-connected
+L?AAF@SIfoBwig noncover 26 edges 2-connected
+L?AAF@SIbwBwig noncover 26 edges 2-connected
+L?AAF@SI_]N_ig noncover 25 edges 2-connected
+L?AAF@Si_}N_ig noncover 27 edges 2-connected
+L?AAF@SedTN_Fo noncover 27 edges 2-connected
+L?AAF@SMfoBwig noncover 27 edges 2-connected
+L?AAF@SEuoTSFo noncover 26 edges 2-connected
+L?AAF@SEvoTSFo noncover 27 edges 2-connected
+L?AAF@SErwTSFo noncover 27 edges 2-connected
+L?AAF@SDv_FOig noncover 25 edges 2-connected
+L?AAF@SDv_Eoig noncover 25 edges
+L?AAF@SDv_Foig noncover 26 edges 2-connected
+L?AAF@SDv_TE^? cover    26 edges 2-connected
+L?AAF@SDuoFOig noncover 25 edges 2-connected
+L?AAF@SDuoBoig noncover 25 edges 2-connected
+L?AAF@SDuoFoig noncover 26 edges 2-connected
+L?AAF@SDrg^?iK cover    26 edges 2-connected
+L?AAF@SDrgUOgg noncover 24 edges
+L?AAF@SDrgUOig noncover 25 edges
+L?AAF@SDrgUOai noncover 25 edges
+L?AAF@SDrgFOig noncover 25 edges 2-connected
+L?AAF@SDrgVOig noncover 26 edges 2-connected
+L?AAF@SDrgVOai noncover 26 edges 2-connected
+L?AAF@SDrwTSm_ noncover 27 edges 2-connected
+L?AAF@SDrwTSFo noncover 27 edges 2-connected
+L?AAF@SDtcTS^? noncover 26 edges 2-connected
+L?AAF@SDssTS^? noncover 26 edges 2-connected
+L?AAF@SDps^?ig noncover 26 edges 2-connected
+L?AAF@SDpsN_ig noncover 26 edges 2-connected
+L?AAF@SDpk^?ig noncover 26 edges 2-connected
+L?AAF@SDpkTS^? noncover 26 edges 2-connected
+L?AAF@SDp[TS^? noncover 26 edges 2-connected
+L?AAF@SDo{^?ig noncover 26 edges 2-connected
+L?AAF@SDo{TS^? noncover 26 edges 2-connected
+L?AAF@SDtD^?N_ noncover 26 edges 2-connected
+L?AAF@SDsTN_m_ noncover 26 edges 2-connected
+L?AAF@SDtT^?Fo noncover 27 edges 2-connected
+L?AAF@SDtTFo}? noncover 27 edges 2-connected
+L?AAF@SBv_Eoig noncover 25 edges 2-connected
+L?AAF@SBv_TS^? noncover 26 edges 2-connected
+L?AAF@SBv_TSN_ noncover 26 edges 2-connected
+L?AAF@SBvOTS^? noncover 26 edges 2-connected
+L?AAF@SBuoTS^? noncover 26 edges 2-connected
+L?AAF@SBuoTSN_ noncover 26 edges 2-connected
+L?AAF@SBuoTSFo noncover 26 edges 2-connected
+L?AAF@SBtoN_ig noncover 26 edges 2-connected
+L?AAF@SBroF_ig noncover 25 edges 2-connected
+L?AAF@SBroEoig noncover 25 edges 2-connected
+L?AAF@SBroBoig noncover 25 edges 2-connected
+L?AAF@SBroFoig noncover 26 edges 2-connected
+L?AAF@SBroSSN_ noncover 25 edges 2-connected
+L?AAF@SBroTS^? noncover 26 edges 2-connected
+L?AAF@SBroTSFo noncover 26 edges 2-connected
+L?AAF@SBvoFoig noncover 27 edges 2-connected
+L?AAF@SBvoTSFo noncover 27 edges 2-connected
+L?AAF@SBrwTSm_ noncover 27 edges 2-connected
+L?AAF@SBrwTSFo noncover 27 edges 2-connected
+L?AAF@SBtcTS^? noncover 26 edges 2-connected
+L?AAF@SBtSN_ig noncover 26 edges 2-connected
+L?AAF@s\DoBwak noncover 27 edges 2-connected
+L?AAF@s\DcBwak noncover 27 edges 2-connected
+L?AAF@s\?}VOak noncover 28 edges 2-connected
+L?AAF@[{?yN_Bs cover    27 edges 2-connected
+L?AAF?V{BwFoBs cover    28 edges 2-connected
+L?AAF?V{@kN_Bs cover    27 edges 2-connected
+L?AAF?V\BgUOae noncover 26 edges
+L?AAF?V\BgVOae noncover 27 edges 2-connected
+L?AA@b_uAYBska noncover 25 edges 2-connected
+L?AA@b_TEoBsic noncover 24 edges 2-connected
+L?AA@b_T?|TQ}? noncover 25 edges 2-connected
+L?AA@b_T?^TQ^? noncover 25 edges 2-connected
+L?AA@b_\DcBsas noncover 25 edges 2-connected
+L?AA@b_Z@k@{qQ noncover 25 edges 2-connected
+L?AA@b_Hbw@{qS noncover 25 edges 2-connected
+L?AA@b_D_^XI^? noncover 25 edges 2-connected
+L?AA@b_qRw@{Lc noncover 26 edges 2-connected
+L?AA@b_qRw@{Dk noncover 26 edges 2-connected
+L?AA@b_RRoBskc noncover 25 edges 2-connected
+L?AA@b_RO|^?kc noncover 26 edges 2-connected
+L?AA@b_RO|N_kc noncover 26 edges 2-connected
+L?AA@b_DiYM_ka noncover 24 edges
+L?AA@b_DiYN_ka noncover 25 edges 2-connected
+L?AA@aoXCUhk}? noncover 25 edges 2-connected
+L?AA@aoqTS@{Lc noncover 25 edges 2-connected
+L?AA@aoqO^VOLc noncover 26 edges 2-connected
+L?AA@bGXF_RQLg noncover 24 edges 2-connected
+L?AA@bGXBoEsec noncover 24 edges 2-connected
+L?AA@bGXAwEsec noncover 24 edges 2-connected
+L?AA@bGX?lJ_ec noncover 23 edges 2-connected
+L?AA@bGX?lN_ec noncover 24 edges 2-connected
+L?AA@bGXCc}?Lg noncover 23 edges
+L?AA@bGXCc~?Lg noncover 24 edges 2-connected
+L?AA@bGXCs~?Lg noncover 25 edges 2-connected
+L?AA@bGXCsn_Lg noncover 25 edges 2-connected
+L?AA@_gaUBIe}? noncover 23 edges
+L?AA@_gaQ`wK}? noncover 22 edges
+L?AA@_goYY^?ci noncover 24 edges 2-connected
+L?AA@agX?NFoas noncover 24 edges 2-connected
+L?AA@agLAJN_qS noncover 24 edges
+L?AA@ag\@[?{as noncover 24 edges 2-connected
+L?AA@agPXkN_qQ noncover 25 edges 2-connected
+L?AA@agP]QN_Di noncover 25 edges 2-connected
+L?AA@b@yBgFSaq noncover 25 edges 2-connected
+L?AA@b@yBgDsaq noncover 25 edges 2-connected
+L?AA@b@yBgPXNg noncover 26 edges 2-connected
+L?AA@b@XFOFSas noncover 24 edges 2-connected
+L?AA@b@XFODsec noncover 24 edges 2-connected
+L?AA@b@XFODsas noncover 24 edges
+L?AA@b@XFORQNg noncover 25 edges 2-connected
+L?AA@b@XFOPYNg noncover 25 edges 2-connected
+L?AA@b@XFoRQLg noncover 25 edges 2-connected
+L?AA@b@XFoRQNg noncover 26 edges 2-connected
+L?AA@b@X?tPY}? noncover 24 edges 2-connected
+L?AA@b@X@\^?ec noncover 25 edges 2-connected
+L?AA@b@XCc}?Lg noncover 23 edges
+L?AA@b@XCc}?Ng noncover 24 edges
+L?AA@b@XCc~?Lg noncover 24 edges
+L?AA@b@XCc~?Ng noncover 25 edges 2-connected
+L?AA@b@XCU~?Mg noncover 25 edges 2-connected
+L?AA@b@XCU~?Fg noncover 25 edges 2-connected
+L?AA@b@XCU~?Ng noncover 26 edges 2-connected
+L?AA@b@XCUds}? noncover 25 edges 2-connected
+L?AA@b@RFOUQJg noncover 24 edges 2-connected
+L?AA@b@RFOUQNg noncover 25 edges 2-connected
+L?AA@b@R@\UQ}? noncover 25 edges 2-connected
+L?AA@b@RDC|?Jg noncover 23 edges
+L?AA@b@RDC|?Ng noncover 24 edges 2-connected
+L?AA@b@RDC~?Jg noncover 24 edges 2-connected
+L?AA@b@RDC~?Ng noncover 25 edges 2-connected
+L?AA@b@RDc~?Ng noncover 26 edges 2-connected
+L?AA@b@RVoFckc noncover 26 edges 2-connected
+L?AA@b@RVoDskc noncover 26 edges 2-connected
+L?AA@b@RRg@saq noncover 24 edges 2-connected
+L?AA@b@RRgDsaq noncover 25 edges 2-connected
+L?AA@b@RTc~?Ng noncover 27 edges 2-connected
+L?AA@aHwDSEsBs noncover 24 edges 2-connected
+L?AA@aHw@LVOBs noncover 24 edges 2-connected
+L?AA@aHw?l@ym_ noncover 24 edges 2-connected
+L?AA@aHw?]vOLg noncover 25 edges 2-connected
+L?AA@aHkFOMcRS noncover 24 edges
+L?AA@aHkAY~?\G noncover 25 edges
+L?AA@aH{DsEsBs noncover 26 edges 2-connected
+L?AA@aHyDcMcRQ noncover 25 edges 2-connected
+L?AA@aHRRH^?ce noncover 25 edges 2-connected
+L?AA@aHXNOUORP noncover 24 edges 2-connected
+L?AA@aHXLc^?RQ noncover 25 edges 2-connected
+L?AA@bHZF_@xLg noncover 26 edges 2-connected
+L?AA@bHBplN_{C noncover 27 edges 2-connected
+L?AADb_m?tFOBw cover    25 edges 2-connected minimal
+L?AADb_m?tFoBw cover    26 edges 2-connected
+L?AADb_TBoBsic noncover 25 edges 2-connected
+L?AADb_TBWBsic noncover 25 edges 2-connected
+L?AADb_TBW@{ic noncover 25 edges 2-connected
+L?AADb_T?\N_ic noncover 25 edges 2-connected
+L?AADb_T?^TQ^? noncover 26 edges 2-connected
+L?AADb_TDSbs^? noncover 26 edges 2-connected
+L?AADb_RBoUQFg noncover 25 edges 2-connected
+L?AADb_RBgBskc noncover 25 edges 2-connected
+L?AADb_RDcbs^? noncover 26 edges 2-connected
+L?AADb_K_lN_RS noncover 25 edges 2-connected
+L?AADb_KaYn_Fg noncover 26 edges 2-connected
+L?AADb_KaYbs}? noncover 26 edges 2-connected
+L?AADb_k`sBsBw cover    26 edges 2-connected
+L?AADb_i_t@{PU cover    26 edges 2-connected
+L?AADb_RVoBskc noncover 27 edges 2-connected
+L?AADb_ROlN_kc noncover 26 edges 2-connected
+L?AADb_RO|N_kc noncover 27 edges 2-connected
+L?AADb_EnoFoBw cover    27 edges 2-connected
+L?AADb_EhwVOBw cover    26 edges 2-connected
+L?AADb_ElcFoBw cover    26 edges 2-connected
+L?AADb_Elc@{PU cover    26 edges 2-connected
+L?AADb_ElsN_Bw cover    27 edges 2-connected
+L?AADb_DlcM_RQ noncover 25 edges
+L?AADb_DlcFoBw cover    26 edges 2-connected
+L?AADbGXBoEsec noncover 25 edges 2-connected
+L?AADbGXAwRQLg noncover 25 edges 2-connected
+L?AADbGX?lN_ec noncover 25 edges 2-connected
+L?AADbGXCsn_Lg noncover 26 edges 2-connected
+L?AADag[Ah^?ae cover    25 edges 2-connected minimal
+L?AADagRRW^?ce cover    26 edges 2-connected
+L?AADawyAYL_cb cover    26 edges 2-connected
+L?AAD`c\Ct^?ak cover    27 edges 2-connected
+L?AAD_kRPwV?ck cover    25 edges 2-connected
+L?AAD_kRPw^?ck cover    26 edges 2-connected
+L?AAD_kRPwVOck cover    26 edges 2-connected
+L?AAD_kRRw^?ck cover    27 edges 2-connected
+L?AAD_kRTsN_ck cover    27 edges 2-connected
+L?AAD_kRP{^?ck cover    27 edges 2-connected
+L?AAD`LyF_N_Bq cover    27 edges 2-connected
+L?AAD`LmBW^?ci cover    27 edges 2-connected
+L?AAD`LmBWN_ci cover    27 edges 2-connected
+L?AAD`LmBWFoci cover    27 edges 2-connected
+L?AAD`LZFoVOck cover    28 edges 2-connected
+L?AAD`LZBwVOck cover    28 edges 2-connected
+L?AAD`LZ@{^?ck cover    28 edges 2-connected
+L?AAD`LZ@{VOck cover    28 edges 2-connected
+L?AAD`LNBWV?ci cover    26 edges 2-connected
+L?AAD`LNBW^?ci cover    27 edges 2-connected
+L?AAD`LNBWVOci cover    27 edges 2-connected
+L?AAD`LibW^?ci cover    27 edges 2-connected
+L?AAD`LMbW^?ci cover    27 edges 2-connected
+L?AA@r_{BwBsBk cover    27 edges 2-connected
+L?AA@qoYAX^?ce cover    25 edges 2-connected minimal
+L?AA@qoRJW^?ce cover    26 edges 2-connected
+L?AEB?oDFoBwa[ noncover 24 edges 2-connected minimal
+L?AEB?oTFoPMFo noncover 25 edges 2-connected
+L?AEB?oLBwXEBw noncover 25 edges 2-connected
+L?AEB?oZ@k@{qI noncover 25 edges 2-connected
+L?AEB?oqJw@{Lc noncover 26 edges 2-connected
+L?AEB?oqJw@{Ds noncover 26 edges 2-connected
+L?AEB?oqGZN_Ds noncover 25 edges 2-connected
+L?AEBAoLbgBwAy cover    26 edges 2-connected
+L?AEBBo]@wBoBw cover    26 edges 2-connected minimal
+L?AEBBo]@sBoBw cover    26 edges 2-connected
+L?AEBBo]@sBWBw cover    26 edges 2-connected
+L?AEBBo]@sBwBw cover    27 edges 2-connected
+L?AEBBo]?{FoBw cover    27 edges 2-connected
+L?AEBBo]?yFoBw cover    27 edges 2-connected
+L?AEBBo]?uFoBw cover    27 edges 2-connected
+L?AEBBo\@wBoBw cover    26 edges 2-connected minimal
+L?AEBBo\@wBwBw cover    27 edges 2-connected
+L?AEBBo\@w@{N_ cover    27 edges 2-connected
+L?AEBBo\@kFoBw cover    27 edges 2-connected
+L?AEBBo\@kBwBw cover    27 edges 2-connected
+L?AEBBo\@kBwA{ cover    27 edges 2-connected
+L?AEBBo\@[@{^? cover    27 edges 2-connected
+L?AEBBo\?{FoBw cover    27 edges 2-connected
+L?AEBBo\?yFoBw cover    27 edges 2-connected
+L?AEBBo\?mFoBw cover    27 edges 2-connected
+L?AEBBo\?mFoyA cover    27 edges 2-connected
+L?AEBBoZ@[@{cU cover    27 edges 2-connected
+L?AEBBoNFoBwBw cover    28 edges 2-connected
+L?AEBBoLbwBwBw cover    28 edges 2-connected
+L?AEBBoJbwFoBw cover    28 edges 2-connected
+L?AEBBoDrwFoBw cover    28 edges 2-connected
+L?AEB?W{BwFoBs cover    26 edges 2-connected minimal
+L?AEB?WTEoPIFo noncover 23 edges
+L?AEB?WTCQ~?Fo noncover 24 edges 2-connected
+L?AEB?WLCQ~?Fo noncover 24 edges 2-connected
+L?AEBBW\@kBwaU noncover 27 edges 2-connected
+L?AEBBW\CqBwHi noncover 27 edges 2-connected
+L?AEBBW\?uEoaT noncover 26 edges 2-connected
+L?AEBBWV?mFoyA cover    27 edges 2-connected
+L?AEBBWV?mBwyA cover    27 edges 2-connected
+L?AEBBWeRwBwHk noncover 28 edges 2-connected
+L?AEBBWeOmN_Hk noncover 27 edges 2-connected
+L?AEBBWeOmBwyA cover    27 edges 2-connected
+L?AEBBWDp{N_yC cover    28 edges 2-connected
+L?AEB?wLFOPIFo noncover 24 edges 2-connected minimal
+L?AEB?wLCQbw}? noncover 25 edges 2-connected
+L?AEB?wL_mN_yA cover    26 edges 2-connected
+L?AEB?wFf_N_Bq cover    26 edges 2-connected minimal
+L?AEB?wDo}N_yC cover    27 edges 2-connected
+L?AEBAw{BwBwBs cover    28 edges 2-connected
+L?AEBAwDrgFoyC cover    27 edges 2-connected minimal
+L?AEB@w\?mFoyA cover    27 edges 2-connected
+L?AEB@wDpwFoyC cover    27 edges 2-connected
+L?AEB@wDpwBwyC cover    27 edges 2-connected
+L?AEB@wDrwFoyC cover    28 edges 2-connected
+L?AEB@wDo}N_yC cover    28 edges 2-connected
+L?AEB?c{BwRKFo noncover 26 edges 2-connected
+L?AEB?c{@kBweW noncover 25 edges 2-connected
+L?AEB?c{@kQKFo noncover 24 edges
+L?AEB?c{@kRKEw noncover 25 edges 2-connected
+L?AEB?c{@[N_Bs cover    25 edges 2-connected minimal
+L?AEB?c{@{RKFo noncover 26 edges 2-connected
+L?AEB?c{@{RKBs noncover 26 edges 2-connected
+L?AEB?c{?mN_eW noncover 25 edges 2-connected
+L?AEB?c{?]RK^? noncover 25 edges 2-connected
+L?AEB?cuBgAweW noncover 24 edges 2-connected
+L?AEB?cuBgBweW noncover 25 edges 2-connected
+L?AEB?cuBgBwaY noncover 25 edges 2-connected
+L?AEB?cuBgQKFo noncover 24 edges 2-connected
+L?AEB?cuBgPKFo noncover 24 edges 2-connected minimal
+L?AEB?cuBwRKFo noncover 26 edges 2-connected
+L?AEB?cu?mN_eW noncover 25 edges 2-connected
+L?AEB?c}?}RK^? noncover 27 edges 2-connected
+L?AEB@c}CrFoFo noncover 28 edges 2-connected
+L?AEB@cNFoRKFo noncover 27 edges 2-connected
+L?AEB@cL_uRK}? noncover 26 edges 2-connected
+L?AEB@cL_m^?eW noncover 26 edges 2-connected
+L?AEB@cL_mN_yA cover    26 edges 2-connected
+L?AEB@cL_}^?eW noncover 27 edges 2-connected
+L?AEB@cL_}B[a[ cover    27 edges 2-connected
+L?AEB?s]?mFoyA cover    26 edges 2-connected minimal
+L?AEB?s\FoBwa[ noncover 27 edges 2-connected
+L?AEB@sLfoBwa[ noncover 28 edges 2-connected
+L?AEB@[{?{@y^? cover    27 edges 2-connected
+L?AEB@[]?mFoyA cover    27 edges 2-connected
+L?AEB@[]?mBwyA cover    27 edges 2-connected
+L?AEB@[\?]Fo{A cover    27 edges 2-connected
+L?AEB@[\?]Bw{A cover    27 edges 2-connected
+L?AEB@[Dp{^?yC cover    28 edges 2-connected
+L?AEB@[Do}^?yC cover    28 edges 2-connected
+L?AEBAX{FoBwBs cover    28 edges 2-connected
+L?AEBAX{BwFoBs cover    28 edges 2-connected
+L?AEBAXm?mBwyA cover    27 edges 2-connected
+L?AEF@oM?{N_Bw cover    26 edges 2-connected minimal
+L?AEF@om?{N_Bw cover    27 edges 2-connected
+L?AEF@o]?{@{^? cover    27 edges 2-connected
+L?AEF@o]?^Fo^? cover    28 edges 2-connected
+L?AEF@o\@kBw}? cover    27 edges 2-connected
+L?AEF@o\@kBwBw cover    27 edges 2-connected
+L?AEF@o\@kBwA{ cover    27 edges 2-connected
+L?AEF@o\?{FoBw cover    27 edges 2-connected
+L?AEF@o\?mFo}? cover    27 edges 2-connected
+L?AEF@o\?^FoN_ cover    28 edges 2-connected
+L?AEF@o\?^FoFo cover    28 edges 2-connected
+L?AEF@oZ@{@{^? cover    28 edges 2-connected
+L?AEF@oFBoFoBw cover    26 edges 2-connected minimal
+L?AEF@oFFo@{N_ cover    27 edges 2-connected
+L?AEF@oV@[Bw}? cover    27 edges 2-connected
+L?AEF@oV?{Bw}? cover    27 edges 2-connected
+L?AEF@oV?{@{}? cover    27 edges 2-connected
+L?AEF@oV?{@{^? cover    27 edges 2-connected
+L?AEF@oV?mFo}? cover    27 edges 2-connected
+L?AEF@oV?]Bo}? cover    26 edges 2-connected
+L?AEF@oV?^Fo}? cover    28 edges 2-connected
+L?AEF@oN?{^?Bw cover    27 edges 2-connected
+L?AEF@oMbw@{Fo cover    28 edges 2-connected
+L?AEF@oM_{^?Fo cover    27 edges 2-connected
+L?AEF@oM_{N_Bw cover    27 edges 2-connected
+L?AEF@oM_}^?N_ cover    28 edges 2-connected
+L?AEF@oLfoBw^? cover    28 edges 2-connected
+L?AEFBo]@wBoBo cover    26 edges 2-connected minimal
+L?AEFBo]@wBoFo cover    27 edges 2-connected
+L?AEFBo]@wBwN_ cover    28 edges 2-connected
+L?AEFBo]@sBoFo cover    27 edges 2-connected
+L?AEFBo]@sBwN_ cover    28 edges 2-connected
+L?AEFBo]@sBwFo cover    28 edges 2-connected
+L?AEFBo]@sBwBw cover    28 edges 2-connected
+L?AEFBo]@kBw^? cover    28 edges 2-connected
+L?AEFBo]@kBwN_ cover    28 edges 2-connected
+L?AEFBo]?{FoBw cover    28 edges 2-connected
+L?AEFBo]@{Bw^? cover    29 edges 2-connected
+L?AEFBo\@kBoFo cover    27 edges 2-connected
+L?AEFBo\@kBoBw cover    27 edges 2-connected
+L?AEFBo\@kFoBw cover    28 edges 2-connected
+L?AEFBo\@kAw}? cover    27 edges
+L?AEFBo\@kBw}? cover    28 edges 2-connected
+L?AEFBo\@kBw^? cover    28 edges 2-connected
+L?AEFBo\@kBwN_ cover    28 edges 2-connected
+L?AEFBo\@kBwFo cover    28 edges 2-connected
+L?AEFBo\?{FoFo cover    28 edges 2-connected
+L?AEFBo\?{FoBw cover    28 edges 2-connected
+L?AEFBo\@{Bw}? cover    29 edges 2-connected
+L?AEFBo\@{Bw^? cover    29 edges 2-connected
+L?AEFBo\@{BwN_ cover    29 edges 2-connected
+L?AEFBoNBwBwN_ cover    29 edges 2-connected
+L?AEFBoN?{N_Fo cover    28 edges 2-connected
+L?AEFBoN?{N_Bw cover    28 edges 2-connected
+L?AEFBoN@{Bw}? cover    29 edges 2-connected
+L?AEFBo^?}Fo}? cover    30 edges 2-connected
+L?AEFBoM_}N_Bw cover    29 edges 2-connected
+L?AEFBoLbwBw}? cover    29 edges 2-connected
+L?AEFBoLbwBw^? cover    29 edges 2-connected
+L?AEFBoLbwBwN_ cover    29 edges 2-connected
+L?AEF?wDv_N_N_ cover    27 edges 2-connected
+L?AEF?wDvOBo^? cover    26 edges 2-connected minimal
+L?AEF?wDrg^?N_ cover    27 edges 2-connected
+L?AEF@w\@kBw}? cover    28 edges 2-connected
+L?AEF@w\?mFo}? cover    28 edges 2-connected
+L?AEF@w\?mFoyA cover    28 edges 2-connected
+L?AEF@wVFoBwFo cover    29 edges 2-connected
+L?AEF@wV@kBw}? cover    28 edges 2-connected
+L?AEF@wV?{Bw}? cover    28 edges 2-connected
+L?AEF@wV@{Bw}? cover    29 edges 2-connected
+L?AEF@wV?mFo}? cover    28 edges 2-connected
+L?AEF@wV?mFoyA cover    28 edges 2-connected
+L?AEF@wN?}^?N_ cover    29 edges 2-connected
+L?AEF@wN?}^?Fo cover    29 edges 2-connected
+L?AEF@wM_}^?N_ cover    29 edges 2-connected
+L?AEF@wM_}^?Fo cover    29 edges 2-connected
+L?AEF@wLfoBw^? cover    29 edges 2-connected
+L?AEF@wLfoBwN_ cover    29 edges 2-connected
+L?AEF@wFfoBw^? cover    29 edges 2-connected
+L?AEF@wF`w^?Fo cover    28 edges 2-connected
+L?AEF@wFvoFo^? cover    30 edges 2-connected
+L?AEF@wFvoFoN_ cover    30 edges 2-connected
+L?AEF@wFvoFoFo cover    30 edges 2-connected
+L?AEFBwFrwFo}? cover    31 edges 2-connected
+L?AEFBwFrwFo^? cover    31 edges 2-connected
+L?AEF@cL@{@]Fo cover    27 edges 2-connected
+L?AEF@c\?vFoN_ cover    28 edges 2-connected
+L?AEF@cHfoBw^? cover    27 edges 2-connected
+L?AEF@cHfoB[N_ cover    27 edges 2-connected minimal
+L?AEF@cLbwB[N_ cover    28 edges 2-connected
+L?AEF@cLbwB[Fo cover    28 edges 2-connected
+L?AEF?s\FoBwN_ cover    28 edges 2-connected
+L?AEF?s\?VfoFo cover    28 edges 2-connected
+L?AEF@s}?}Fo^? cover    30 edges 2-connected
+L?AEF@s}?}FoFo cover    30 edges 2-connected
+L?AEF@s\FoBwN_ cover    29 edges 2-connected
+L?AEF@s\@{BwA{ cover    29 edges 2-connected
+L?AEF@s\?m^?N_ cover    28 edges 2-connected
+L?AEF@sZFoBwN_ cover    29 edges 2-connected
+L?AEF@sZ?mFoyA cover    28 edges 2-connected
+L?AEF@sLfoBw}? cover    29 edges 2-connected
+L?AEF@sLfoBw^? cover    29 edges 2-connected
+L?AEF@sJfoBw^? cover    29 edges 2-connected
+L?AEF@[}BwBwFo cover    30 edges 2-connected
+L?AEF@[}?}Fo}? cover    30 edges 2-connected
+L?AEF@[}?}Fo^? cover    30 edges 2-connected
+L?AEF@[VFoBwN_ cover    29 edges 2-connected
+L?AEF@[VFoBwFo cover    29 edges 2-connected
+L?AEF@[V?{Bw}? cover    28 edges 2-connected
+L?AEF@[V?u^?gM cover    28 edges 2-connected
+L?AEF@[L_}^?}? cover    29 edges 2-connected
+L?AEF@[L_}^?^? cover    29 edges 2-connected
+L?AEF?{}?}N_N_ cover    30 edges 2-connected
+L?AEF?{\FoBwN_ cover    29 edges 2-connected
+L?AEF?{\@k^?Fo cover    28 edges 2-connected
+L?AEF?{\?{^?Fo cover    28 edges 2-connected
+L?AE@b_LBWXIBw noncover 25 edges 2-connected
+L?AE@b_LEQn_Bw noncover 26 edges 2-connected
+L?AE@b_\@kBsA{ cover    26 edges 2-connected
+L?AE@b_Z@[Bs}? cover    26 edges 2-connected
+L?AE@b_D_^XI^? noncover 26 edges 2-connected
+L?AE@b_F_^^?^? cover    27 edges 2-connected
+L?AE@b_Bo|^?^? cover    27 edges 2-connected
+L?AE@b_Dn_N_N_ cover    26 edges 2-connected
+L?AE@b_Dn_N_Fg cover    26 edges 2-connected
+L?AE@b_Djg^?N_ cover    26 edges 2-connected
+L?AE@aoqQY^?Bw cover    26 edges 2-connected minimal
+L?AE@`oLBW@{qS noncover 25 edges 2-connected
+L?AE@`oLBw@{qS noncover 26 edges 2-connected
+L?AE@`oL_^N_qS noncover 27 edges 2-connected
+L?AE@`oqRW@{Lc noncover 26 edges 2-connected
+L?AE@bGY?ln_N_ cover    26 edges 2-connected minimal
+L?AE@bGyBwFoDk cover    27 edges 2-connected
+L?AE@bGy?lN_N_ cover    26 edges 2-connected minimal
+L?AE@`gDhkN_yC cover    26 edges 2-connected
+L?AE@`gDh{N_qS cover    27 edges 2-connected
+L?AE@`H[?]n_Lg noncover 26 edges 2-connected
+L?AE@`HZF_EsBq noncover 26 edges 2-connected
+L?AE@`HBpLL_{C noncover 25 edges 2-connected
+L?AE@`HBpLN_{C noncover 26 edges 2-connected
+L?AE@`HBpLN_sE noncover 26 edges 2-connected
+L?AE@`HBplN_{C noncover 27 edges 2-connected
+L?AE@`HHh{N_uC cover    27 edges 2-connected
+L?AE@bH{BWEsBs noncover 27 edges 2-connected
+L?AE@bHyBWDoLg cover    26 edges 2-connected
+L?AE@bHyBWFoLg cover    27 edges 2-connected
+L?AE@bHyBwFoDk cover    28 edges 2-connected
+L?AE@bHy@[N_Lg cover    27 edges 2-connected
+L?AE@bHJbW^?Lg cover    27 edges 2-connected
+L?AE@bHBplN_{C noncover 28 edges 2-connected
+L?AE@`D[BW@yMg noncover 25 edges 2-connected
+L?AE@`D[?]n_Mg noncover 26 edges 2-connected
+L?AE@`DqTpN_Lc noncover 27 edges 2-connected
+L?AEBbo\@k@{N_ cover    28 edges 2-connected
+L?AEBbo\@k@{aU cover    28 edges 2-connected
+L?AEBboJ`w@{^? cover    28 edges 2-connected
+L?AEB`gBp[N_{C cover    27 edges 2-connected
+L?AEB`gBp[N_sE cover    27 edges 2-connected
+L?AEBbgZ?]Fo{A cover    28 edges 2-connected
+L?AEB`cBrwFo{C cover    28 edges 2-connected
+L?AEB`s\?]FoA{ cover    28 edges 2-connected
+L?AEB`k]?]Fo{A cover    28 edges 2-connected
+L?AEB`k\?]Fo{A cover    28 edges 2-connected
+L?AEB_uLfON_qK cover    28 edges 2-connected
+L?AEB_mLf_N_Bq cover    28 edges 2-connected
+L?AEB_NyBwFo{G cover    29 edges 2-connected
+L?AEB_NmBWFo{G cover    28 edges 2-connected
+L?AEB_N]BwFo{G cover    29 edges 2-connected
+L?AEB_N\@{N_{G cover    29 edges 2-connected
+L?AEB_N\F`FoN_ cover    29 edges 2-connected
+L?AEB_NZBwFo{G cover    29 edges 2-connected
+L?AEB_NZ@{^?{G cover    29 edges 2-connected
+L?AEB_NNBoFo{G cover    28 edges 2-connected
+L?AEB_NNFoFo{G cover    29 edges 2-connected
+L?AEB_NN@{N_{G cover    29 edges 2-connected
+L?AEB_N^BwFo{G cover    30 edges 2-connected
+L?AEB_NMboFo{G cover    28 edges 2-connected
+L?AEB_NM`{^?{G cover    29 edges 2-connected
+L?AEB_NLf`N_N_ cover    29 edges 2-connected
+L?AEB_NJfON_{G cover    28 edges 2-connected
+L?AEB_NJfON_sK cover    28 edges 2-connected
+L?AEB_NJdoN_sK cover    28 edges 2-connected
+L?AEB_NJboN_{G cover    28 edges 2-connected
+L?AEB_NJboN_sK cover    28 edges 2-connected
+L?AEB_NJbgN_{G cover    28 edges 2-connected
+L?AEB_NJbgN_sK cover    28 edges 2-connected
+L?AEB_NJbW\?{G cover    27 edges 2-connected
+L?AEB_NJbWN?{G cover    27 edges 2-connected
+L?AEB_NJbW^?{G cover    28 edges 2-connected
+L?AEB_NJbW^?sK cover    28 edges 2-connected
+L?AEB_NJbW]C^? cover    28 edges 2-connected
+L?AEB_NJ`wN?{G cover    27 edges 2-connected
+L?AEB_NJ`wN?sK cover    27 edges 2-connected
+L?AEB_NJ`w^?sK cover    28 edges 2-connected
+L?AEB_NJbw^?sK cover    29 edges 2-connected
+L?AEB_NJf`N_N_ cover    29 edges 2-connected
+L?AEFboJbwFoBw cover    30 edges 2-connected
+L?AE@poJ?\N_sE cover    26 edges 2-connected
+L?AE@poBjwFo{C cover    28 edges 2-connected
+L?AE@poBh[N_sE cover    27 edges 2-connected
+L?AEAJo\@[RGMo noncover 26 edges 2-connected
+L?AEAJo\@[VGA{ noncover 27 edges 2-connected
+L?AEAJo\@[BWmO noncover 26 edges 2-connected
+L?AEAJo\@{VGA{ noncover 28 edges 2-connected
+L?AEAJoZ@kRGMo noncover 26 edges 2-connected
+L?AEAJoZ?{RGMo noncover 26 edges 2-connected
+L?AEAJoZ?{VGMo noncover 27 edges 2-connected
+L?AEAJoZ?uFomO noncover 27 edges 2-connected
+L?ABBAO{Ce@}ZI cover    27 edges 2-connected
+L?ABBAO{BH?}cq cover    25 edges
+L?ABBAO{BH?}eq cover    26 edges
+L?ABBAO{BH@}eq cover    27 edges 2-connected
+L?ABFBoVBwBwBw cover    29 edges 2-connected
+L?ABF@cDstN_yC noncover 28 edges 2-connected
+L?ABFAYFf_^?Bq cover    28 edges 2-connected
+L?ABAb_LDoBsas noncover 25 edges 2-connected
+L?ABAb_LFoBsas noncover 26 edges 2-connected
+L?ABAb_iO^N_Dk noncover 27 edges 2-connected
+L?ABA`oc`Y~?aw noncover 26 edges 2-connected
+L?ABA`oe_{^?aw cover    26 edges 2-connected
+L?ABAaGyBH?}aq cover    25 edges
+L?ABAaGyAh?}aq cover    25 edges 2-connected minimal
+L?ABAaGE_]Cm^? noncover 24 edges 2-connected
+L?ABAaGE`I`w^? noncover 23 edges 2-connected
+L?ABAaGaoNKe}A cover    26 edges 2-connected
+L?ABAaGaoNMe}A cover    27 edges 2-connected
+L?ABAaGBssN_HY noncover 25 edges 2-connected
+L?ABA_gEcUSI}? noncover 23 edges
+L?ABA_gaO]Au^? noncover 24 edges 2-connected
+L?ABA_giO]N_Dk noncover 25 edges 2-connected
+L?ABAagavON_TK cover    26 edges 2-connected
+L?ABAaQuBoLcH[ cover    26 edges 2-connected
+L?ABAaQTFoDkas noncover 26 edges 2-connected
+L?ABAaQLDoPYJW noncover 25 edges 2-connected
+L?ABAaQLCU~?JW noncover 26 edges 2-connected
+L?ABAaQJCU^?JW noncover 25 edges 2-connected
+L?ABAaQJCUDK}? noncover 24 edges 2-connected
+L?ABAaQFbgDkaq noncover 26 edges 2-connected
+L?ABAaQH[U^?JW noncover 26 edges 2-connected
+L?ABAaIFah^?gU noncover 26 edges 2-connected
+L?ABAaIHW]L_uC noncover 25 edges 2-connected
+L?ABAaIHW]N_uC noncover 26 edges 2-connected
+L?ABAaIHW]N_ec noncover 26 edges 2-connected
+L?ABA_Yw@J@y^? noncover 25 edges 2-connected
+L?ABA_Ys?]Cm^? noncover 25 edges 2-connected
+L?ABA_Yk?]Ck^? noncover 24 edges 2-connected
+L?ABA_Y[DB^?as noncover 25 edges
+L?ABA_YiCUN?gW noncover 23 edges
+L?ABA_Yi?]Ck^? noncover 24 edges 2-connected
+L?ABA_YyBoPWgW noncover 24 edges
+L?ABA_YatB\?^? noncover 25 edges 2-connected
+L?ABA_YatB\?VA noncover 25 edges 2-connected
+L?ABA_YatBN?}? noncover 25 edges
+L?ABA_YatB^?^? noncover 26 edges 2-connected
+L?ABA_YatB^?\C noncover 26 edges 2-connected
+L?ABA_YatB^?XK noncover 26 edges 2-connected
+L?ABA_YatB^?TE noncover 26 edges 2-connected
+L?ABA_YatBM_}? noncover 25 edges 2-connected
+L?ABA_YatBL_}? noncover 25 edges 2-connected
+L?ABAaYebg^?aq cover    27 edges 2-connected
+L?ABAaYFf_N_Bq cover    27 edges 2-connected
+L?ABAaJeeoN_XK cover    27 edges 2-connected
+L?ABAaJefoN_XK cover    28 edges 2-connected
+L?ABAaJFfOJ_gT noncover 26 edges 2-connected
+L?ABAaJFaw^?gU noncover 27 edges 2-connected
+L?ABEaoXAw@{ec noncover 26 edges 2-connected
+L?ABEaoXCsn_Bw noncover 27 edges 2-connected
+L?ABE`cBtoRS^? noncover 27 edges 2-connected
+L?ABE`cBpw]?eg noncover 26 edges 2-connected
+L?ABE`cBpw\?eg noncover 26 edges 2-connected
+L?ABE`cBpw^?eg noncover 27 edges 2-connected
+L?ABE`cBpwRS^? noncover 27 edges 2-connected
+L?ABE`cBrwRS^? noncover 28 edges 2-connected
+L?ABE`cBrwRSeg noncover 28 edges 2-connected
+L?ABE`cBrwRS{C noncover 28 edges 2-connected
+L?ABE`[Z@Y^?ce cover    28 edges 2-connected
+L?ABBb_V?x@{_u cover    27 edges 2-connected
+L?ABBb_FG^N_^? cover    28 edges 2-connected
+L?ABBbG{CUEd}? cover    27 edges 2-connected
+L?ABBbGy@hPX}? cover    27 edges 2-connected
+L?ABBbGLLoPY@y cover    27 edges 2-connected
+L?ABBbGLKU~?}? cover    28 edges 2-connected
+L?ABBaYebg^?aq cover    28 edges 2-connected
+L?AB?rOXAw@sec noncover 24 edges 2-connected
+L?AB?rOX?\RQ^? noncover 25 edges 2-connected
+L?AB?rOFbgCkwS noncover 25 edges 2-connected
+L?AB?rOBksN_HY noncover 26 edges 2-connected
+L?AB?rOBjIN_ea noncover 26 edges 2-connected
+L?AB?qQuBwLcH[ cover    27 edges 2-connected
+L?AB?qQ]EoLcHY cover    26 edges 2-connected
+L?AB?qQTDA~?XW noncover 25 edges 2-connected
+L?AB?qQRDA~?XW noncover 25 edges 2-connected
+L?AB?qQFeoLcwS noncover 26 edges 2-connected
+L?AB?qQFbX^?wS noncover 27 edges 2-connected
+L?ABCpoajo^?XS cover    27 edges 2-connected
+L?ABCpoaiw^?XS cover    27 edges 2-connected
+L?ABCpSamoN_XS cover    27 edges 2-connected
+L?ABAr_LDoPQFg noncover 25 edges 2-connected
+L?ABAr_LCSbs}? noncover 26 edges 2-connected
+L?ABApo]CsPSHR cover    26 edges 2-connected
+L?ABApoaks^?XE cover    27 edges 2-connected
+L?ABApoaks^?HU cover    27 edges 2-connected
+L?ABApoaksN_HU cover    27 edges 2-connected
+L?ABCf_Y?|^?ZO noncover 27 edges 2-connected
+L?ABCf_y?|Lg}? noncover 28 edges 2-connected
+L?ABCf_}BYBs}? noncover 29 edges 2-connected
+L?ABCf_}BYBsFg noncover 29 edges 2-connected
+L?ABCf_TDoLgFg noncover 26 edges 2-connected
+L?ABCf_FEoHgDg noncover 24 edges 2-connected
+L?ABCf_FEoHgFg noncover 25 edges 2-connected
+L?ABCf_FEoLgFg noncover 26 edges 2-connected
+L?ABCf_F?|^?ZO noncover 27 edges 2-connected
+L?ABCf_FaY^?Fg noncover 27 edges 2-connected
+L?ABCf_FbY^?Fg noncover 28 edges 2-connected
+L?ABCfO]@Z^?ZO cover    28 edges 2-connected
+L?ABCfO\FoDkZO cover    28 edges 2-connected
+L?ABCeWyBQKk}? cover    27 edges 2-connected
+L?ABCeWyBQKk@m cover    27 edges 2-connected
+L?ABCeWyBJLg}? cover    28 edges 2-connected
+L?ABCeWuBQN_XW cover    27 edges 2-connected
+L?ABCdWFaY^?gM noncover 27 edges 2-connected
+L?ABCdKFaY^?gM noncover 27 edges 2-connected
+L?ABCc[RO{^?gM noncover 27 edges 2-connected
+L?ABCc[RV@^?Fa noncover 27 edges 2-connected
+L?ABCeYuAwLgXW cover    28 edges 2-connected
+L?ABCeYuBwLgXW cover    29 edges 2-connected
+L?ABCeYuBwLgH[ cover    29 edges 2-connected
+L?ABCeYuAYN_XW cover    28 edges 2-connected
+L?ABCeY]BY^?XW cover    29 edges 2-connected
+L?ABCeY}BwLgXW cover    30 edges 2-connected
+L?ABCeYRVoN_XW cover    29 edges 2-connected
+L?ABCeYRQw^?XW cover    28 edges 2-connected
+L?ABCc]RQw]?gM noncover 27 edges 2-connected
+L?ABCc]RQw^?gM noncover 28 edges 2-connected
+L?ABCdheeoN_XS cover    28 edges 2-connected
+L?ABCdheeoN_HU cover    28 edges 2-connected
+L?ABCdhebo^?XS cover    28 edges 2-connected
+L?ABCdhefo^?XS cover    29 edges 2-connected
+L?ABCdhefoN_XS cover    29 edges 2-connected
+L?ABCdheaw^?XS cover    28 edges 2-connected
+L?AFF@oV?{N_Bw cover    28 edges 2-connected
+L?AFF@W}BwBwFo cover    30 edges 2-connected
+L?AFF@wFo}^?^? cover    31 edges 2-connected
+L?AFF@S^FoBwFo cover    30 edges 2-connected
+L?AFF@[]FoBwFo cover    30 edges 2-connected
+L?AFF@[]?{Bw}? cover    29 edges 2-connected
+L?AFF@[}BwBwFo cover    31 edges 2-connected
+L?AFF@{}BwBwFo cover    32 edges 2-connected
+L?AFE`oF`w^?Bw cover    28 edges 2-connected
+L?AFE`oF`w@{^? cover    28 edges 2-connected
+L?AF?zo{?{N_Bk cover    29 edges 2-connected
+L?AF?zou?{N_wQ cover    29 edges 2-connected
+L?AF?w]]FB^?^? cover    30 edges 2-connected
+L?AF?w]\F_[K^? cover    29 edges 2-connected
+L?AF?w]\FB^?^? cover    30 edges 2-connected
+L?AF?w]VF_^?wW cover    29 edges 2-connected
+L?AF?w]VFB^?}? cover    30 edges 2-connected
+L?AF?w]VFB^?^? cover    30 edges 2-connected
+L?AF?w]w^oN_}? cover    31 edges 2-connected
+L?ABePceMoN_HU cover    28 edges 2-connected
+L?ABeOsqJg^?ai cover    28 edges 2-connected
+L?ABeOsqJgEi}? cover    28 edges 2-connected
+L?ABeOsqHi~?^? cover    29 edges 2-connected
+L?BE@_o{@k?}oY cover    26 edges
+L?BE@_o{@k?}qY cover    27 edges
+L?BE@_o{@k@}qY cover    28 edges 2-connected
+L?BE@_g{@[?}oY cover    26 edges 2-connected
+L?BE@_go^_Eq@y cover    26 edges
+L?BE@_go^_?|Nc cover    27 edges 2-connected
+L?BE@_goWNFq}A cover    28 edges 2-connected
+L?BE@ow{@k?}oY cover    28 edges 2-connected
+L?BE@ow{@[?}oY cover    28 edges 2-connected
+L?BDB?{m?mBwyA cover    28 edges 2-connected
+L?BDF@wNFoBwFo cover    30 edges 2-connected
+L?BDF@wN?{^?Fo cover    29 edges 2-connected
+L?BDF?{}FoBwFo cover    31 edges 2-connected
+L?BDA_g]@YIT@{ cover    26 edges 2-connected
+L?BDA_gF`Y^?Si noncover 26 edges 2-connected
+L?BDA_gJV_IU@y cover    26 edges 2-connected
+L?BDAbgU_{DggU noncover 27 edges 2-connected
+L?BDA_YF`Y^?g[ noncover 27 edges 2-connected
+L?BDA_YBtQZ?HX noncover 26 edges 2-connected
+L?BDA_]JQs^?gY noncover 28 edges 2-connected
+L?BD?r_LAS~?Fg noncover 26 edges 2-connected
+L?BD?pW{?{SL@{ cover    27 edges 2-connected
+L?BD?pWg]oBq@y cover    27 edges 2-connected
+L?BD?pWg\oBq@y cover    27 edges 2-connected
+L?BD?osQjo[GF_ noncover 25 edges 2-connected
+L?BD?osQjo[GF` noncover 26 edges 2-connected
+L?BD?osQg{]?}? noncover 26 edges 2-connected
+L?BD?osQg{Z?}? noncover 26 edges 2-connected
+L?BD?osQg{N?}? noncover 26 edges 2-connected
+L?BD?osQg{^?}? noncover 27 edges 2-connected
+L?BD?osQg{^?oY noncover 27 edges 2-connected
+L?BD?osQg{[G}? noncover 26 edges 2-connected
+L?BD?osQnA^?Fa noncover 27 edges 2-connected
+L?BDApWm?{?}gY cover    28 edges 2-connected
+L?BD@j_QvoBs}? noncover 29 edges 2-connected
+L?BD@hWFaU]?}? noncover 27 edges 2-connected
+L?BD@hWFaU^?}? noncover 28 edges 2-connected
+L?BD@hWFaU^?gM noncover 28 edges 2-connected
+L?BD@jWu?{HW}? noncover 28 edges 2-connected
+L?BD@g]Qv_Z?}? noncover 28 edges 2-connected
+L?BD@g]Qv_^?}? noncover 29 edges 2-connected
+L?BD@g]Qvo^?}? noncover 30 edges 2-connected
+L?B@eQomAT^?LQ cover    28 edges 2-connected
+L?B@eQoQn_Ei}? cover    28 edges 2-connected
+L?B@eQoQn_Ei@y cover    28 edges 2-connected
+L?B@eQoQnOEi}? cover    28 edges 2-connected
+L?B@eQoQhi~?}? cover    29 edges 2-connected
+L?B@eOwLUD~?}? cover    29 edges 2-connected
+L?B@eO{NES^?LQ cover    29 edges 2-connected
+L?B@`ZGNES^?LI cover    28 edges 2-connected
+L?B@`ZPNEo^?os cover    29 edges 2-connected
+L?B@pr_{?xWX}? cover    29 edges 2-connected
+L?B@pr_FME~?}? cover    30 edges 2-connected
+L?`@F@gBpwQs{C noncover 27 edges 2-connected
+L?`@F?k]CkBwsg noncover 27 edges 2-connected
+L?`@F?k]?}YSFo noncover 28 edges 2-connected
+L?`@F?kQdgBwsg noncover 26 edges 2-connected
+L?`@F?kQ_}YSlC noncover 27 edges 2-connected
+L?`@?b_UEcOyFg noncover 24 edges 2-connected
+L?`@?b_U?ZLGhS noncover 23 edges
+L?`@?b_]@YBssa noncover 25 edges 2-connected
+L?`@?b_JBoBssc noncover 24 edges
+L?`@?b_FIUN?lA noncover 24 edges 2-connected
+L?`@?boNAs@{os noncover 26 edges 2-connected
+L?`@Cb_l?lDgs` noncover 25 edges 2-connected
+L?`@CbOLBoHYJW noncover 25 edges 2-connected
+L?`@CbOLAQn?JW noncover 24 edges
+L?`@CbOlBoDkQs noncover 26 edges 2-connected
+L?`@CbOFBoKIJW noncover 24 edges
+L?`@CbOWRoBqJW noncover 25 edges 2-connected
+L?`@C`oY?ZQaN? noncover 23 edges
+L?`@C`oD`w@kYS noncover 24 edges 2-connected
+L?`@C`oD`w@{YS noncover 25 edges 2-connected
+L?`@C`od`w@{YS noncover 26 edges 2-connected
+L?`@C`oBZQF_da noncover 25 edges 2-connected
+L?`@Cbod`w@{YS noncover 27 edges 2-connected
+L?`@C`WL?{?{Qs noncover 24 edges 2-connected
+L?`@C`WhN_F_Bq noncover 25 edges 2-connected
+L?`@Eb_U_t@{HU cover    27 edges 2-connected
+L?`@E`gE`wSadg noncover 25 edges 2-connected
+L?`@E`gDchJOBo noncover 24 edges 2-connected
+L?`@E`gB`wQc{C noncover 25 edges 2-connected
+L?`@E`gB`wQs{C noncover 26 edges 2-connected
+L?`@E`gB`wUAdg noncover 25 edges 2-connected
+L?`@E`gBpwQs{C noncover 27 edges 2-connected
+L?`@E`gBqsU_dg noncover 26 edges 2-connected
+L?`@E`gBqsQodG noncover 25 edges 2-connected
+L?`@E`gBqsQodg noncover 26 edges 2-connected
+L?`@E`gBqsQSdg noncover 26 edges 2-connected
+L?`@E`gBqsOsdg noncover 26 edges 2-connected
+L?`@E`gBqsQsdg noncover 27 edges 2-connected
+L?`@E`gBqsQs{C noncover 27 edges 2-connected
+L?`DAaoNAs@{hQ noncover 27 edges 2-connected
+L?`DAaoBXwJOhP noncover 26 edges 2-connected
+L?`DAao@ys]AhQ cover    27 edges 2-connected
+L?`DAao@|INAUa cover    27 edges 2-connected
+L?`DAboU`w@{hS noncover 28 edges 2-connected
+L?`DAboUdI@{hS cover    28 edges 2-connected
+L?`DAboU`Y@{hS cover    28 edges 2-connected
+L?`DA`gdHw@w{@ noncover 26 edges 2-connected
+L?`DA`g`^_@xUc cover    27 edges 2-connected
+L?`DA_w{DI?}Ua cover    27 edges 2-connected
+L?`DA_whO]JQ{A cover    27 edges 2-connected
+L?`DEasJPwJOOm noncover 28 edges 2-connected
+L?`D@bo]As@{`U cover    28 edges 2-connected
+L?`D@`gN?]Qc{A noncover 26 edges 2-connected
+L?`D@_w{EB@yFa cover    27 edges 2-connected
+L?`D@_w{CJ@yUa cover    27 edges 2-connected
+L?`DB_kSjo@w`U noncover 27 edges 2-connected
+L?`D@PO{@X?}Sq cover    26 edges 2-connected
+L?`D@RoN?{IWoU noncover 27 edges 2-connected
+L?`D@pg{ChBo@{ noncover 27 edges 2-connected
+L?`@`b_FJoHWl@ noncover 26 edges 2-connected
+L?`@eDgdN_FgNO noncover 28 edges 2-connected
+L?bB@_W{?{?}oY cover    27 edges 2-connected
+L?bB@`WN?]O]{A cover    28 edges 2-connected
+L?bAP_o{@w@moY cover    27 edges 2-connected
+L?bAP_o{AR?}La cover    27 edges 2-connected
+L?`bCboYSk@{dc cover    29 edges 2-connected
+L?`bCboYO{@{dc cover    29 edges 2-connected
+L?`bC`W{CL@yYQ cover    28 edges 2-connected
+L?`bC`Wd_]LI{A cover    28 edges 2-connected
+L?r@`boNEE@{os cover    30 edges 2-connected

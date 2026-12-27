@@ -1,0 +1,8 @@
+# The two triangle-free graphs with 11 vertices for which scripts/schedules.py finds no schedule
+# (the Groetzsch graph and the Andrasfai graph And(4) = C11(1,4)), classified by
+# scripts/orientations.py classify:
+#   cover    = cover graph, but every Hasse orientation has a triple diamond: not omega-forced under CH   (1 graph)
+#   noncover = not a cover graph: not omega-forced under CH   (1 graph)
+# Both are minimal: all their proper subgraphs have a Hasse orientation without triple diamond.
+J?BD@g]Qvo? noncover 20 edges minimal
+J?bFF`wN?{? cover    22 edges minimal

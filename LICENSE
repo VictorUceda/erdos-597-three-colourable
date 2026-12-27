@@ -1,0 +1,11 @@
+Text, tables and data (README.md, PROOF.md, data/ including data/README.md, scripts/sinkc_notes.md,
+lean/README.md, the reports review/*.md and the logs review/referee_J/*.log and *.out): Creative
+Commons Attribution 4.0 International
+(CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+
+Code (lean/*.lean, lean/*.sh, scripts/*.py, scripts/*.c, review/*.py, and the programs in
+review/referee_J/ and review/referee_K/: *.py, *.c, *.cpp, *.sh): Apache License, Version 2.0; see
+LICENSE-APACHE. Part 1 of lean/Erdos597ThreeColourable.lean is derived from the repository
+lefttosolve2/open-math-agents, which is distributed under the same license; see NOTICE.
+
+Copyright (c) 2026 Víctor Uceda Uceda

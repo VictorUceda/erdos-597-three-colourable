@@ -1,0 +1,14 @@
+10v example IsO_bDSM? 1296 0
+open M??CB@oq?NeqfO^_? 30 2 2
+open M??E@_ik?]GmtG~?? 30 2 2
+open M??E@b_k@sJ_pQB{? 29 8 8
+open M??ED@OEo^V_^?hK? 30 4 4
+open M??ED@OUO^N_n?hK? 30 4 4
+open M?AA@aHw?]~?\GDk? 30 2 2
+open M?AAD@OyAyFoigDs? 30 6 6
+open M?AAD@Wgn_FoVOBq? 30 6 6
+open M?AADBO\@\VOVOA{? 31 18 16
+open M?AAD_kyF_HgN_ch? 30 2 2
+open M?AEB?o\?m^?BwaM? 30 4 4
+arcs.out Counter({'extensions': 2566, 'orientations': 2566, 'linked': 2531, 'graphs': 769, 'linked graphs': 753})
+extarcs.out Counter({'graphs': 128015})

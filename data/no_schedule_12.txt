@@ -1,0 +1,45 @@
+# The 37 triangle-free graphs with 12 vertices for which scripts/schedules.py finds no schedule,
+# classified by scripts/orientations.py classify:
+#   good     = has a Hasse orientation without triple diamond; these two graphs have a schedule with
+#              sinks (PROOF.md, Fact 9.9; sink_schedules_12.txt), so they are omega-forced   (2 graphs)
+#   cover    = cover graph, but every Hasse orientation has a triple diamond: not omega-forced under CH   (11 graphs)
+#   noncover = not a cover graph: not omega-forced under CH   (24 graphs)
+# "minimal" marks the three graphs without a Hasse orientation without triple diamond all of whose
+# proper subgraphs have one.
+K?ABA_YatB^? noncover 21 edges
+K?`@E`gBqsQs noncover 22 edges
+K?`bCboYO^Qq cover    25 edges
+K?ABCf_}BYBs noncover 24 edges
+K?`DAboU_^Si cover    24 edges minimal
+K?`FAos{?{Sg noncover 23 edges
+K?`FAo]]DgSg noncover 24 edges
+K?AEFBwFrwFo cover    26 edges
+K?ABE`cBrwRS noncover 23 edges
+K?`@F?k]?}YS noncover 23 edges
+K?`FE`wl?{Dg good     24 edges
+K?r@`boN?^WY cover    26 edges
+K?`@eDgdN_Fg noncover 23 edges
+K?BD@j_QvoBs noncover 24 edges
+K??ED?qEqR^? noncover 20 edges
+K??ED?qEqR^_ noncover 21 edges
+K??ED?qEqZ^? noncover 21 edges
+K??ED?qEqZ^_ noncover 22 edges
+K??ED?qFqZ^? noncover 22 edges
+K??ED?qFqZ^_ noncover 23 edges
+K?`@F@wlEcBw good     23 edges
+K?AAF@SuDTBw noncover 22 edges
+K?AAF@S]?}TS noncover 22 edges minimal
+K?AAF@S}?}TS noncover 23 edges
+K?AAF@SBrwTS noncover 22 edges
+K?AEF@s}?}Fo cover    25 edges
+K?AEF@sLfoBw cover    24 edges
+K?BD@hWFf_HW noncover 22 edges minimal
+K?BD@hWFaU^? noncover 23 edges
+K?BD@g]Qv_^? noncover 24 edges
+K?BD@g]Qvo^? noncover 25 edges
+K?AEFBo\@kAw cover    22 edges
+K?AEFBo\@kBw cover    23 edges
+K?AEFBo\@{Bw cover    24 edges
+K?AEFBo^?}Fo cover    25 edges
+K?AEFBoLbwBw cover    24 edges
+K?BD?osQg{^? noncover 22 edges

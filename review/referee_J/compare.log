@@ -1,0 +1,2 @@
+mutations Counter({('move pick', False): 171275, ('move pick', True): 20845, ('swap', True): 8668, ('swap', False): 8154, ('edge flip', False): 4861, ('edge flip', True): 2719, ('given', True): 758})
+final Counter({('move pick', False): 171275, ('random', False): 35917, ('move pick', True): 20845, ('random', True): 14083, ('swap', True): 8668, ('swap', False): 8154, ('edge flip', False): 4861, ('edge flip', True): 2719, ('given', True): 758, ('sat', True): 758}) total 268038
